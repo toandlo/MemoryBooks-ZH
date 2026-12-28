@@ -907,3 +907,6 @@ p.stmb-help-drawer-copy {
         grid-template-columns: 1fr;
     }
 }
+
+.stmb-zh-guide { padding: 12px 16px; margin: 12px 0; border-left: 3px solid #76bfa7; background: #76bfa714; border-radius: 6px; line-height: 1.7; }
+.stmb-zh-guide ol { margin: 6px 0 0; padding-inline-start: 1.4em; font-size: .92em; }

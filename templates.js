@@ -7,7 +7,11 @@ import { Handlebars } from '../../../../lib.js';
  * Main settings template
  */
 export const settingsTemplate = Handlebars.compile(`
-    <h2 data-i18n="STMemoryBooks_Settings">📕 Memory Books</h2>
+    <h2 data-i18n="STMemoryBooks_Settings">章节记忆 · Memory Books</h2>
+    <section class="stmb-zh-guide">
+        <strong>定稿后再归档</strong>
+        <ol><li>绑定本书的世界书，选择「章节归档」预设。</li><li>只圈选正文，跳过构思、草稿与作者指令。</li><li>保存前核对时间线、人物知情范围和未解伏笔。</li></ol>
+    </section>
 
         <details class="stmb-help-drawer info-block hint">
             <summary>

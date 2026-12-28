@@ -505,7 +505,7 @@ const AI_REFERENCE_MANUAL_LOCALES = new Map([
   ["zh-hant", "zh-tw"],
 ]);
 
-function getAIReferenceManualLocale(locale = getCurrentLocale?.()) {
+function getAIReferenceManualLocale(locale = "zh-cn") {
   const normalizedLocale = String(locale || "en")
     .trim()
     .replaceAll("_", "-")
@@ -14266,30 +14266,8 @@ async function init() {
   try {
     const current = getCurrentLocale?.() || "en";
 
-    // Try to fetch JSON bundle for current locale (works without JSON import assertions)
-    try {
-      const jsonData = await loadLocaleJson(current);
-      if (jsonData) {
-        addLocaleData(current, jsonData);
-      }
-    } catch (e) {
-      console.warn("STMemoryBooks: Failed to load JSON locale bundle:", e);
-    }
-
-    // Merge statically-bundled locales (English fallback, and any inline bundles)
-    if (localeData && typeof localeData === "object") {
-      if (localeData[current]) {
-        addLocaleData(current, localeData[current]);
-      }
-      if (current !== "en" && localeData["en"]) {
-        addLocaleData(
-          current,
-          Object.fromEntries(
-            Object.entries(localeData["en"]).filter(([k]) => true),
-          ),
-        );
-      }
-    }
+    const chinese = await loadLocaleJson("zh-cn");
+    addLocaleData(current, { ...localeData.en, ...chinese });
   } catch (e) {
     console.warn("STMemoryBooks: Failed to merge plugin locales:", e);
   }

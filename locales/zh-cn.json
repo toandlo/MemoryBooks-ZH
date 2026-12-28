@@ -40,7 +40,7 @@
   "STMemoryBooks_Progress_OpenChat": "请手动打开此聊天以应用其待处理的更新。",
   "STMemoryBooks_Progress_OK": "确定",
   "STMemoryBooks_Progress_Discard": "丢弃待处理的更新",
-  "STMemoryBooks_Progress_DiscardConfirm": "保留当前最后处理消息标记并丢弃此待处理的更新？故事书中保存的记忆将保留。",
+  "STMemoryBooks_Progress_DiscardConfirm": "保留当前最后处理消息标记并丢弃此待处理的更新？世界书中保存的记忆将保留。",
   "STMemoryBooks_Progress_Empty": "没有待处理的进度更新。",
   "STMemoryBooks_Progress_RetrySettings": "重试保存待处理的更新",
   "STMemoryBooks_SidePromptRegeneration_Button": "重新生成 Side Prompt",
@@ -74,7 +74,7 @@
   "STMemoryBooks_Regeneration_Success": "记忆已成功重新生成。",
   "STMemoryBooks_Regeneration_Failed": "记忆重新生成失败。",
   "STMemoryBooks_Regeneration_LinkedWarningTitle": "不会更新链接副本",
-  "STMemoryBooks_Regeneration_LinkedWarningBody": "批准后只会替换点击的条目。以下链接的故事书不会更改：",
+  "STMemoryBooks_Regeneration_LinkedWarningBody": "批准后只会替换点击的条目。以下链接的世界书不会更改：",
   "STMemoryBooks_Regeneration_GroupChoiceTitle": "重新生成链接的群组记忆",
   "STMemoryBooks_Regeneration_GroupChoiceBody": "此群聊记忆有 {{count}} 个链接的角色条目。要重新生成哪些条目？",
   "STMemoryBooks_Regeneration_GroupChoiceEntryOnly": "仅重新生成此条目",
@@ -90,7 +90,7 @@
   "STMemoryBooks_Regeneration_SemanticTitle": "语义标题",
   "STMemoryBooks_Regeneration_FinalTitle": "最终格式化标题",
   "STMemoryBooks_Regeneration_Approve": "批准替换",
-  "STMemoryBooks_Settings": "📕记忆书",
+  "STMemoryBooks_Settings": "章节记忆 · Memory Books",
   "STMemoryBooks_HelpGuidesSummary": "帮助与指南",
   "STMemoryBooks_AIReferenceManualOption": "下载记忆书 AI 参考手册，将其上传到您偏好的助手，然后询问有关记忆书的问题。",
   "STMemoryBooks_DownloadAIReferenceManual": "下载 AI 参考手册（.md）",
@@ -304,10 +304,10 @@
   "STMemoryBooks_NoMemoriesProcessedYet": "此聊天尚未处理任何记忆。",
   "STMemoryBooks_TargetNotRendered": "最高记忆为 #{{messageId}}。向上滚动或加载更多消息以到达它。",
   "STMemoryBooks_UnhideBeforeMemory": "生成记忆前取消隐藏的消息 (运行 /unhide X-Y)",
-  "STMemoryBooks_EnableManualMode": "启用手动故事书模式",
-  "STMemoryBooks_ManualModeDesc": "启用后，您必须为记忆指定一个故事书，而不是使用绑定到聊天的故事书。",
-  "STMemoryBooks_AutoCreateLorebook": "自动创建故事书 (如果不存在)",
-  "STMemoryBooks_AutoCreateLorebookDesc": "启用后，如果不存在故事书，则自动创建并绑定到聊天。",
+  "STMemoryBooks_EnableManualMode": "启用手动世界书模式",
+  "STMemoryBooks_ManualModeDesc": "启用后，您必须为记忆指定一个世界书，而不是使用绑定到聊天的世界书。",
+  "STMemoryBooks_AutoCreateLorebook": "自动创建世界书 (如果不存在)",
+  "STMemoryBooks_AutoCreateLorebookDesc": "启用后，如果不存在世界书，则自动创建并绑定到聊天。",
   "STMemoryBooks_CopyMemoryBooksOnBranch": "创建分支时复制记忆书",
   "STMemoryBooks_CopyMemoryBooksOnBranchDesc": "启用后，新聊天分支将获得当前聊天绑定或手动指定记忆书的独立副本。",
   "STMemoryBooks_BranchCopySuccess": "已创建并绑定分支记忆书“{{name}}”。",
@@ -318,29 +318,29 @@
   "STMemoryBooks_BranchCopyCreateFailed": "未能创建记忆书副本“{{name}}”。",
   "STMemoryBooks_BranchCopyWorking": "正在复制分支记忆书。完成之前请勿切换聊天。",
   "STMemoryBooks_BranchCopyChatChanged": "由于当前聊天已切换，分支记忆书复制已停止。",
-  "STMemoryBooks_LorebookNameTemplate": "故事书名称模板:",
-  "STMemoryBooks_LorebookNameTemplateDesc": "自动创建的故事书名称模板。支持 {{char}}, {{user}}, {{chat}} 占位符。",
+  "STMemoryBooks_LorebookNameTemplate": "世界书名称模板:",
+  "STMemoryBooks_LorebookNameTemplateDesc": "自动创建的世界书名称模板。支持 {{char}}, {{user}}, {{chat}} 占位符。",
   "STMemoryBooks_LorebookNameTemplatePlaceholder": "LTM - {{char}} - {{chat}}",
-  "STMemoryBooks_CurrentLorebookConfig": "当前故事书配置",
+  "STMemoryBooks_CurrentLorebookConfig": "当前世界书配置",
   "STMemoryBooks_Mode": "模式:",
-  "STMemoryBooks_ActiveLorebook": "活动故事书:",
+  "STMemoryBooks_ActiveLorebook": "活动世界书:",
   "STMemoryBooks_NoneSelected": "未选择",
-  "STMemoryBooks_UsingChatBound": "使用聊天绑定的故事书",
-  "STMemoryBooks_NoChatBound": "无聊天绑定的故事书。记忆将需要选择故事书。",
+  "STMemoryBooks_UsingChatBound": "使用聊天绑定的世界书",
+  "STMemoryBooks_NoChatBound": "无聊天绑定的世界书。记忆将需要选择世界书。",
   "STMemoryBooks_Clear": "清除",
-  "STMemoryBooks_GroupCharacterLorebooks": "群组角色故事书",
-  "STMemoryBooks_GroupCharacterLorebooksDesc": "为每个群组成员选择一本故事书。同一本角色故事书可以重复选择。如果 STLO 可用，单独的角色故事书也会添加发言者筛选；清除选择时会保留任何现有的 STLO 筛选。",
-  "STMemoryBooks_GroupCharacterLorebooksRequiresSTLO": "单独指定故事书需要 STLO。",
-  "STMemoryBooks_GroupLorebooksNoMembers": "没有可用于手动故事书设置的群组成员。",
-  "STMemoryBooks_GroupManualLorebooksIncomplete": "群组手动故事书尚未完整：{{details}}",
-  "STMemoryBooks_GroupManualLorebookMissing": "{{name}}：未选择故事书",
+  "STMemoryBooks_GroupCharacterLorebooks": "群组角色世界书",
+  "STMemoryBooks_GroupCharacterLorebooksDesc": "为每个群组成员选择一本世界书。同一本角色世界书可以重复选择。如果 STLO 可用，单独的角色世界书也会添加发言者筛选；清除选择时会保留任何现有的 STLO 筛选。",
+  "STMemoryBooks_GroupCharacterLorebooksRequiresSTLO": "单独指定世界书需要 STLO。",
+  "STMemoryBooks_GroupLorebooksNoMembers": "没有可用于手动世界书设置的群组成员。",
+  "STMemoryBooks_GroupManualLorebooksIncomplete": "群组手动世界书尚未完整：{{details}}",
+  "STMemoryBooks_GroupManualLorebookMissing": "{{name}}：未选择世界书",
   "STMemoryBooks_GroupManualLorebookDeleted": "{{name}}：找不到 \"{{lorebookName}}\"",
   "STMemoryBooks_GroupManualLorebookCanonicalConflict": "{{name}}：群组 Memory Book \"{{lorebookName}}\" 不能同时作为角色 Memory Book",
   "STMemoryBooks_GroupCharacterLorebookStloSyncFailed": "无法更新 \"{{lorebookName}}\" 的 STLO 角色筛选：{{message}}",
   "STMemoryBooks_CharacterLorebookUnavailableGroupBook": "不可用的群组 Memory Book：{{name}}",
-  "STMemoryBooks_GroupMemberLorebookSet": "{{name}} 的手动故事书已设为 \"{{lorebookName}}\"",
-  "STMemoryBooks_GroupMemberLorebookCleared": "{{name}} 的手动故事书已清除",
-  "STMemoryBooks_GroupMemberLorebookClearedStloRetained": "{{name}} 的手动故事书已清除。其 STLO 角色筛选已保留；如果不再需要，请在 STLO 中移除。",
+  "STMemoryBooks_GroupMemberLorebookSet": "{{name}} 的手动世界书已设为 \"{{lorebookName}}\"",
+  "STMemoryBooks_GroupMemberLorebookCleared": "{{name}} 的手动世界书已清除",
+  "STMemoryBooks_GroupMemberLorebookClearedStloRetained": "{{name}} 的手动世界书已清除。其 STLO 角色筛选已保留；如果不再需要，请在 STLO 中移除。",
   "STMemoryBooks_ManualLorebookUnavailableCharacterBook": "不可用的角色 Memory Book：{{name}}",
   "STMemoryBooks_ManualLorebookCharacterConflict": "角色 Memory Book 不能同时作为群组的主 Memory Book。",
   "STMemoryBooks_GroupLockedCharacterLorebookDeleted": "{{name}}：找不到已锁定的 Memory Book“{{lorebookName}}”；请解锁并修复此分配",
@@ -354,11 +354,11 @@
   "STMemoryBooks_CharacterMemoryBookUnlocked": "{{characterName}} 不再有已锁定的 Memory Book。",
   "STMemoryBooks_CharacterMemoryBookLocked": "在手动模式下，{{characterName}} 将始终使用“{{lorebookName}}”作为 Memory Book。",
   "STMemoryBooks_CharacterMemoryBookUnlockBeforeChange": "更改此角色的手动 Memory Book 前，请先解锁。",
-  "STMemoryBooks_PleaseSelectGroupLorebookForManualMode": "请为手动模式选择群组故事书",
+  "STMemoryBooks_PleaseSelectGroupLorebookForManualMode": "请为手动模式选择群组世界书",
   "STMemoryBooks_AllowSceneOverlap": "允许场景重叠",
   "STMemoryBooks_AllowSceneOverlapTooltip": "默认情况下，STMB 会避免记忆之间的消息 ID 重叠。勾选此框可跳过该检查。",
   "STMemoryBooks_AllowSceneOverlapDesc": "勾选此框以跳过检查重叠的记忆/场景。",
-  "STMemoryBooks_RefreshEditor": "添加记忆后刷新故事书编辑器",
+  "STMemoryBooks_RefreshEditor": "添加记忆后刷新世界书编辑器",
   "STMemoryBooks_MaxTokens": "最大响应 tokens:",
   "STMemoryBooks_MaxTokensDesc": "用于记忆摘要的最大 tokens 数量。输入 '0' 可默认使用 Chat Completion 预设设置。",
   "STMemoryBooks_AutoSummaryEnabled": "自动创建记忆摘要",
@@ -380,21 +380,21 @@
   "STMemoryBooks_OpenConsolidation": "打开合并",
   "STMemoryBooks_Later": "稍后",
   "STMemoryBooks_AutoSummaryReadyTitle": "自动摘要准备就绪",
-  "STMemoryBooks_AutoSummaryNoAssignedLorebook": "自动摘要已启用，但此聊天没有分配的故事书。",
-  "STMemoryBooks_AutoSummarySelectOrPostponeQuestion": "您想为记忆存储选择一个故事书，还是推迟此自动摘要？",
+  "STMemoryBooks_AutoSummaryNoAssignedLorebook": "自动摘要已启用，但此聊天没有分配的世界书。",
+  "STMemoryBooks_AutoSummarySelectOrPostponeQuestion": "您想为记忆存储选择一个世界书，还是推迟此自动摘要？",
   "STMemoryBooks_PostponeLabel": "推迟多少条消息？",
   "STMemoryBooks_Postpone10": "10 条消息",
   "STMemoryBooks_Postpone20": "20 条消息",
   "STMemoryBooks_Postpone30": "30 条消息",
   "STMemoryBooks_Postpone40": "40 条消息",
   "STMemoryBooks_Postpone50": "50 条消息",
-  "STMemoryBooks_Button_SelectLorebook": "选择故事书",
+  "STMemoryBooks_Button_SelectLorebook": "选择世界书",
   "STMemoryBooks_Button_Postpone": "推迟",
-  "STMemoryBooks_Error_NoLorebookSelectedForAutoSummary": "未为自动摘要选择故事书。",
+  "STMemoryBooks_Error_NoLorebookSelectedForAutoSummary": "未为自动摘要选择世界书。",
   "STMemoryBooks_Info_AutoSummaryPostponed": "自动摘要已推迟 {{count}} 条消息。",
-  "STMemoryBooks_Error_NoLorebookForAutoSummary": "没有可用于自动摘要的故事书。",
-  "STMemoryBooks_Error_SelectedLorebookNotFound": "未找到所选故事书 \"{{name}}\"。",
-  "STMemoryBooks_Error_FailedToLoadSelectedLorebook": "加载所选故事书失败。",
+  "STMemoryBooks_Error_NoLorebookForAutoSummary": "没有可用于自动摘要的世界书。",
+  "STMemoryBooks_Error_SelectedLorebookNotFound": "未找到所选世界书 \"{{name}}\"。",
+  "STMemoryBooks_Error_FailedToLoadSelectedLorebook": "加载所选世界书失败。",
   "STMemoryBooks_DefaultMemoryCount": "默认先前记忆数量:",
   "STMemoryBooks_DefaultMemoryCountDesc": "创建新记忆时包含的先前记忆的默认数量。",
   "STMemoryBooks_MemoryCount0": "无 (0 个记忆)",
@@ -451,9 +451,9 @@
   "STMemoryBooks_IncludePreviousMemories": "包括先前的记忆作为上下文:",
   "STMemoryBooks_PreviousMemoriesDesc": "先前的记忆提供上下文以获得更好的连续性。",
   "STMemoryBooks_Found": "找到",
-  "STMemoryBooks_ExistingMemorySingular": "故事书中的现有记忆。",
-  "STMemoryBooks_ExistingMemoriesPlural": "故事书中的现有记忆。",
-  "STMemoryBooks_NoMemoriesFound": "在故事书中未找到现有记忆。",
+  "STMemoryBooks_ExistingMemorySingular": "世界书中的现有记忆。",
+  "STMemoryBooks_ExistingMemoriesPlural": "世界书中的现有记忆。",
+  "STMemoryBooks_NoMemoriesFound": "在世界书中未找到现有记忆。",
   "STMemoryBooks_APIOverride": "API 覆盖设置:",
   "STMemoryBooks_CurrentSTSettings": "当前 SillyTavern 设置:",
   "STMemoryBooks_API": "API",
@@ -490,7 +490,7 @@
   "STMemoryBooks_Profile_MemoryMethod": "记忆创建方法:",
   "STMemoryBooks_Profile_PresetSelectDesc": "选择一个预设。在摘要提示管理器中创建和编辑预设。",
   "STMemoryBooks_Profile_UseGroupSpecificPrompts": "在群聊中使用单独的群组和角色提示词",
-  "STMemoryBooks_Profile_UseGroupSpecificPromptsDesc": "启用后，群聊记忆会对群组故事书使用群组提示词，对以角色为重点的目标使用角色提示词。",
+  "STMemoryBooks_Profile_UseGroupSpecificPromptsDesc": "启用后，群聊记忆会对群组世界书使用群组提示词，对以角色为重点的目标使用角色提示词。",
   "STMemoryBooks_Profile_GroupPreset": "群组摘要提示词：",
   "STMemoryBooks_Profile_CharacterPreset": "角色摘要提示词：",
   "STMemoryBooks_CustomPromptManaged": "自定义提示现在由摘要提示管理器控制。",
@@ -608,16 +608,16 @@
   "STMemoryBooks_SidePrompts_NoNameProvidedUsingUntitled": "未提供名称，使用“无标题侧边提示”。",
   "STMemoryBooks_SidePromptLorebookSourceChat": "聊天覆盖",
   "STMemoryBooks_SidePromptLorebookSourceTemplate": "侧边提示设置",
-  "STMemoryBooks_SidePromptLorebookSourceMemory": "记忆故事书默认值",
-  "STMemoryBooks_SidePromptLorebookSameAsMemoryNamed": "与记忆故事书相同（{{name}}）",
-  "STMemoryBooks_SidePromptLorebookSameAsMemoryNone": "与记忆故事书相同（未选择）",
-  "STMemoryBooks_SidePromptLorebookTarget": "故事书目标",
+  "STMemoryBooks_SidePromptLorebookSourceMemory": "记忆世界书默认值",
+  "STMemoryBooks_SidePromptLorebookSameAsMemoryNamed": "与记忆世界书相同（{{name}}）",
+  "STMemoryBooks_SidePromptLorebookSameAsMemoryNone": "与记忆世界书相同（未选择）",
+  "STMemoryBooks_SidePromptLorebookTarget": "世界书目标",
   "STMemoryBooks_SidePromptLorebookCurrentTarget": "当前目标：",
   "STMemoryBooks_SidePromptLorebookSource": "来源：",
   "STMemoryBooks_SidePromptLorebookSaveTo": "将侧边提示条目保存到：",
   "STMemoryBooks_SidePromptLorebookHelp": "更改此目标时，会询问是仅为此聊天保存，还是为此侧边提示今后保存。",
-  "STMemoryBooks_SaveLorebookTarget": "保存故事书目标",
-  "STMemoryBooks_SaveLorebookTargetDesc": "将此侧边提示的故事书目标仅为此聊天保存，还是为此侧边提示今后保存？",
+  "STMemoryBooks_SaveLorebookTarget": "保存世界书目标",
+  "STMemoryBooks_SaveLorebookTargetDesc": "将此侧边提示的世界书目标仅为此聊天保存，还是为此侧边提示今后保存？",
   "STMemoryBooks_ThisChatOnly": "仅此聊天",
   "STMemoryBooks_ThisSidePromptGoingForward": "此侧边提示今后使用",
   "STMemoryBooks_MenuItem": "记忆书",
@@ -630,10 +630,10 @@
   "STMemoryBooks_AfterMemory": "记忆之后",
   "STMemoryBooks_Manual": "手动",
   "STMemoryBooks_AutomaticChatBound": "自动 (聊天绑定)",
-  "STMemoryBooks_UsingChatBoundLorebook": "正在使用聊天绑定的故事书 \"<strong>{{lorebookName}}</strong>\"",
-  "STMemoryBooks_NoChatBoundLorebook": "没有聊天绑定的故事书。记忆将需要选择故事书。",
-  "STMemoryBooks_ManualLorebookSetupTitle": "手动故事书设置",
-  "STMemoryBooks_ManualLorebookSetupDesc1": "您有一个聊天绑定的故事书 \"<strong>{{name}}</strong>\"。",
+  "STMemoryBooks_UsingChatBoundLorebook": "正在使用聊天绑定的世界书 \"<strong>{{lorebookName}}</strong>\"",
+  "STMemoryBooks_NoChatBoundLorebook": "没有聊天绑定的世界书。记忆将需要选择世界书。",
+  "STMemoryBooks_ManualLorebookSetupTitle": "手动世界书设置",
+  "STMemoryBooks_ManualLorebookSetupDesc1": "您有一个聊天绑定的世界书 \"<strong>{{name}}</strong>\"。",
   "STMemoryBooks_ManualLorebookSetupDesc2": "您想在手动模式下使用它还是选择另一个？",
   "STMemoryBooks_UseChatBound": "使用聊天绑定的",
   "STMemoryBooks_SelectDifferent": "选择不同的",
@@ -676,37 +676,37 @@
   "STMemoryBooks_ProxyPassword": "代理密码:",
   "STMemoryBooks_ProxyPasswordPlaceholder": "输入代理密码",
   "STMemoryBooks_Profile_AlsoInclude": "同时包含：",
-  "STMemoryBooks_Profile_AlsoIncludeDesc": "使用此配置文件创建记忆时，将选定的故事书条目作为额外参考上下文包含进去。条目将按下方顺序包含。拖放以重新排序。",
-  "STMemoryBooks_Profile_AlsoIncludeLorebook": "故事书",
+  "STMemoryBooks_Profile_AlsoIncludeDesc": "使用此配置文件创建记忆时，将选定的世界书条目作为额外参考上下文包含进去。条目将按下方顺序包含。拖放以重新排序。",
+  "STMemoryBooks_Profile_AlsoIncludeLorebook": "世界书",
   "STMemoryBooks_Profile_AlsoIncludeEntry": "条目",
   "STMemoryBooks_Profile_AlsoIncludeAdd": "添加",
   "STMemoryBooks_Profile_AlsoIncludeEmpty": "未选择额外上下文条目。",
-  "STMemoryBooks_Profile_AlsoIncludeNoLorebooks": "未找到故事书",
-  "STMemoryBooks_Profile_AlsoIncludeSelectLorebook": "选择故事书...",
+  "STMemoryBooks_Profile_AlsoIncludeNoLorebooks": "未找到世界书",
+  "STMemoryBooks_Profile_AlsoIncludeSelectLorebook": "选择世界书...",
   "STMemoryBooks_Profile_AlsoIncludeSelectEntry": "选择条目...",
   "STMemoryBooks_Profile_AlsoIncludeLoadingEntries": "正在加载条目...",
   "STMemoryBooks_Profile_AlsoIncludeNoEntries": "未找到条目",
   "STMemoryBooks_Profile_AlsoIncludeLoadFailed": "无法加载条目",
   "STMemoryBooks_Profile_AlsoIncludeLoadFailedShort": "加载失败",
-  "STMemoryBooks_Profile_AlsoIncludeMissingLorebook": "缺少故事书",
+  "STMemoryBooks_Profile_AlsoIncludeMissingLorebook": "缺少世界书",
   "STMemoryBooks_Profile_AlsoIncludeMissingEntry": "缺少条目",
   "STMemoryBooks_Profile_AlsoIncludeStale": "已失效",
   "STMemoryBooks_Profile_AlsoIncludeDrag": "拖动以重新排序",
   "STMemoryBooks_Profile_AlsoIncludeRemove": "移除",
-  "STMemoryBooks_Profile_AlsoIncludeMissingSelection": "请先选择 故事书和条目。",
+  "STMemoryBooks_Profile_AlsoIncludeMissingSelection": "请先选择 世界书和条目。",
   "STMemoryBooks_Profile_AlsoIncludeDuplicate": "该条目已包含在此配置文件中。",
   "STMemoryBooks_Profile_AlsoIncludeSkipped": "部分额外上下文条目无法加载，已被跳过。",
-  "STMemoryBooks_LorebookEntrySettings": "故事书条目设置",
-  "STMemoryBooks_LorebookEntrySettingsDesc": "这些设置控制生成的记忆如何保存到故事书中。",
-  "STMemoryBooks_ConsolidateArcs_LorebookEntrySettingsDesc": "这些设置控制生成的记忆如何保存到故事书中。",
-  "STMemoryBooks_LorebookEntryTitleOverride": "故事书条目标题覆盖",
+  "STMemoryBooks_LorebookEntrySettings": "世界书条目设置",
+  "STMemoryBooks_LorebookEntrySettingsDesc": "这些设置控制生成的记忆如何保存到世界书中。",
+  "STMemoryBooks_ConsolidateArcs_LorebookEntrySettingsDesc": "这些设置控制生成的记忆如何保存到世界书中。",
+  "STMemoryBooks_LorebookEntryTitleOverride": "世界书条目标题覆盖",
   "STMemoryBooks_LorebookEntryTitleOverridePlaceholder": "可选标题模板（例如：NPC {{npcname}}）",
   "STMemoryBooks_LorebookEntryTitleOverrideHelp": "可选。此处会解析标准 ST 宏和所需的运行时宏，且 STMB 仍会在末尾附加 (STMB SidePrompt)。",
-  "STMemoryBooks_LorebookEntryKeywords": "故事书条目关键词",
+  "STMemoryBooks_LorebookEntryKeywords": "世界书条目关键词",
   "STMemoryBooks_LorebookEntryKeywordsPlaceholder": "可选的逗号分隔关键词",
-  "STMemoryBooks_LorebookEntryKeywordsHelp": "可选。填写后，这些关键词会应用到 upsert 的故事书条目中。只能使用提示或响应格式中已经存在的宏。",
+  "STMemoryBooks_LorebookEntryKeywordsHelp": "可选。填写后，这些关键词会应用到 upsert 的世界书条目中。只能使用提示或响应格式中已经存在的宏。",
   "STMemoryBooks_LorebookEntryKeywordsTooltip": "只能使用 ST 标准宏，或在提示或响应格式中已经定义的宏。",
-  "STMemoryBooks_SidePromptKeywordsInvalidMacros": "故事书条目关键词只能使用提示或响应格式中已经存在的宏：{{macros}}。",
+  "STMemoryBooks_SidePromptKeywordsInvalidMacros": "世界书条目关键词只能使用提示或响应格式中已经存在的宏：{{macros}}。",
   "STMemoryBooks_OutletName": "输出口名称",
   "STMemoryBooks_OutletNamePlaceholder": "例如，ENDING",
   "STMemoryBooks_ActivationMode": "激活模式:",
@@ -756,10 +756,10 @@
   "STMemoryBooks_Toast_UnableToFindInputFields": "找不到输入字段",
   "STMemoryBooks_Toast_TitleCannotBeEmpty": "记忆标题不能为空",
   "STMemoryBooks_Toast_ContentCannotBeEmpty": "记忆内容不能为空",
-  "STMemoryBooks_Toast_NoMemoryLorebookAssigned": "未分配记忆故事书。打开📕记忆书设置并选择或绑定一个故事书。",
-  "STMemoryBooks_Error_NoMemoryLorebookAssigned": "未分配记忆故事书",
-  "STMemoryBooks_Error_FailedToLoadLorebook": "加载故事书失败",
-  "STMemoryBooks_Toast_FailedToLoadLorebook": "加载所选故事书失败。",
+  "STMemoryBooks_Toast_NoMemoryLorebookAssigned": "未分配记忆世界书。打开📕记忆书设置并选择或绑定一个世界书。",
+  "STMemoryBooks_Error_NoMemoryLorebookAssigned": "未分配记忆世界书",
+  "STMemoryBooks_Error_FailedToLoadLorebook": "加载世界书失败",
+  "STMemoryBooks_Toast_FailedToLoadLorebook": "加载所选世界书失败。",
   "STMemoryBooks_Toast_SidePromptFailed": "侧边提示 \"{{name}}\" 失败: {{message}}",
   "STMemoryBooks_Toast_FailedToUpdateSidePrompt": "更新侧边提示条目 \"{{name}}\" 失败",
   "STMemoryBooks_Toast_FailedToSaveWave": "保存此波次的侧边提示更新失败",
@@ -788,12 +788,12 @@
   "STMemoryBooks_CatchupInvalidInterval": "间隔必须是正整数。",
   "STMemoryBooks_CatchupRequiresAlwaysUseDefault": "/stmb-catchup 是非交互式的。运行前请启用“始终使用默认配置文件”。",
   "STMemoryBooks_CatchupRequiresNoPreviews": "/stmb-catchup 是非交互式的。运行前请禁用记忆预览。",
-  "STMemoryBooks_NoLorebookAvailable": "没有可用的故事书。",
+  "STMemoryBooks_NoLorebookAvailable": "没有可用的世界书。",
   "STMemoryBooks_NoMessagesToSummarize": "尚无要处理的消息。",
   "STMemoryBooks_NoNewMessagesSinceLastMemory": "自上次记忆以来没有新消息。",
   "STMemoryBooks_NextMemoryFailed": "运行 /nextmemory 失败。",
   "STMemoryBooks_OnlyNOfRequestedMemoriesAvailable": "只有部分请求的记忆可用",
-  "STMemoryBooks_NoPreviousMemoriesFound": "在故事书中未找到先前的记忆",
+  "STMemoryBooks_NoPreviousMemoriesFound": "在世界书中未找到先前的记忆",
   "STMemoryBooks_WorkingToast": "正在创建记忆...",
   "STMemoryBooks_MaximumRetryAttemptsReached": "已达到最大重试次数",
   "STMemoryBooks_RetryingMemoryGeneration": "正在重试记忆生成...",
@@ -807,22 +807,22 @@
   "STMemoryBooks_FailedToCreateMemory": "创建记忆失败。",
   "STMemoryBooks_LoadingCharacterData": "SillyTavern 仍在加载角色数据，请稍等几秒钟再试。",
   "STMemoryBooks_GroupChatDataUnavailable": "群聊数据不可用，请稍等几秒钟再试。",
-  "STMemoryBooks_LorebookValidationError": "故事书验证错误",
-  "STMemoryBooks_RetryAfterManualLorebookSelection": "选择故事书后，请再试一次。",
-  "STMemoryBooks_RetryAfterChatLorebookSelection": "在 SillyTavern 中选择故事书后，请再试一次。",
-  "STMemoryBooks_CreateOrSelectChatLorebookThenRetry": "创建替代故事书或选择现有故事书，然后请再试一次。",
-  "STMemoryBooks_SelectManualLorebookThenRetry": "为此聊天选择现有故事书，然后请再试一次。",
-  "STMemoryBooks_SelectChatLorebookThenRetry": "在 SillyTavern 中选择现有故事书，然后请再试一次。",
-  "STMemoryBooks_AutoSummaryRetryAfterSelection": "选择故事书后，请再试一次。",
+  "STMemoryBooks_LorebookValidationError": "世界书验证错误",
+  "STMemoryBooks_RetryAfterManualLorebookSelection": "选择世界书后，请再试一次。",
+  "STMemoryBooks_RetryAfterChatLorebookSelection": "在 SillyTavern 中选择世界书后，请再试一次。",
+  "STMemoryBooks_CreateOrSelectChatLorebookThenRetry": "创建替代世界书或选择现有世界书，然后请再试一次。",
+  "STMemoryBooks_SelectManualLorebookThenRetry": "为此聊天选择现有世界书，然后请再试一次。",
+  "STMemoryBooks_SelectChatLorebookThenRetry": "在 SillyTavern 中选择现有世界书，然后请再试一次。",
+  "STMemoryBooks_AutoSummaryRetryAfterSelection": "选择世界书后，请再试一次。",
   "STMemoryBooks_SceneOverlap": "场景与现有记忆重叠。",
   "STMemoryBooks_UnexpectedError": "发生意外错误。",
   "STMemoryBooks_ChangeManualLorebook": "更改",
   "STMemoryBooks_SelectManualLorebook": "选择",
-  "STMemoryBooks_ManualLorebook": "手动故事书",
-  "STMemoryBooks_FailedToSelectManualLorebook": "选择手动故事书失败",
-  "STMemoryBooks_ClearManualLorebook": "清除手动故事书",
-  "STMemoryBooks_ManualLorebookCleared": "手动故事书已清除",
-  "STMemoryBooks_FailedToClearManualLorebook": "清除手动故事书失败",
+  "STMemoryBooks_ManualLorebook": "手动世界书",
+  "STMemoryBooks_FailedToSelectManualLorebook": "选择手动世界书失败",
+  "STMemoryBooks_ClearManualLorebook": "清除手动世界书",
+  "STMemoryBooks_ManualLorebookCleared": "手动世界书已清除",
+  "STMemoryBooks_FailedToClearManualLorebook": "清除手动世界书失败",
   "STMemoryBooks_SetAsDefault": "设为默认",
   "STMemoryBooks_SetAsDefaultProfileSuccess": "\"{{name}}\" 现在是默认配置文件。",
   "STMemoryBooks_EditProfile": "编辑配置文件",
@@ -860,8 +860,8 @@
   "STMemoryBooks_NoSceneSelectedMakeSure": "未选择场景。请确保已设置开始和结束点。",
   "STMemoryBooks_ClearSceneButton": "清除场景",
   "STMemoryBooks_FailedToImportProfiles": "导入配置文件失败",
-  "STMemoryBooks_ManualLorebookSet": "手动故事书已设置为 \"{{name}}\"",
-  "STMemoryBooks_PleaseSelectLorebookForManualMode": "请为手动模式选择一个故事书",
+  "STMemoryBooks_ManualLorebookSet": "手动世界书已设置为 \"{{name}}\"",
+  "STMemoryBooks_PleaseSelectLorebookForManualMode": "请为手动模式选择一个世界书",
   "STMemoryBooks_FailedToSaveSettings": "保存设置失败。请再试一次。",
   "STMemoryBooks_FailedToInitializeChatMonitoring": "STMemoryBooks: 初始化聊天监控失败。请刷新页面。",
   "STMemoryBooks_Label_CurrentSTModel": "当前 SillyTavern 模型",
@@ -925,25 +925,25 @@
   "STMemoryBooks_TemplateNotFound": "未找到模板 \"{{key}}\"",
   "STMemoryBooks_CopyOfTemplate": "{{name}} (副本)",
   "STMemoryBooks_InvalidSidePromptsJSON": "无效的侧边提示文件结构",
-  "STMemoryBooks_ConverterFileUploadLabel": "单击或拖动以上传故事书文件",
+  "STMemoryBooks_ConverterFileUploadLabel": "单击或拖动以上传世界书文件",
   "STMemoryBooks_ConverterIncludeVectorizedLabel": "包括 🔵 条目",
   "STMemoryBooks_ConverterIncludeVectorizedDescription": "如果启用，具有 vectorized: false 的条目也将作为记忆包含在内。",
   "STMemoryBooks_ConverterConvertButton": "转换文件",
   "STMemoryBooks_ConverterConversionComplete": "转换完成！",
   "STMemoryBooks_ConverterDownloadLink": "下载 {{filename}}",
-  "STMemoryBooks_ConverterErrorProcessingFile": "处理文件时出错。请确保它是有效的 JSON 故事书。错误: {{message}}",
-  "STMemoryBooks_ConverterInvalidLorebookStructure": "无效的故事书结构: 未找到 'entries' 对象。",
+  "STMemoryBooks_ConverterErrorProcessingFile": "处理文件时出错。请确保它是有效的 JSON 世界书。错误: {{message}}",
+  "STMemoryBooks_ConverterInvalidLorebookStructure": "无效的世界书结构: 未找到 'entries' 对象。",
   "STMemoryBooks_ConverterUsingDefaultRegex": "使用默认值: {{regex}}",
   "STMemoryBooks_ConverterConversionStats": "转换完成。检查了 {{totalEntries}} 个条目，并将 {{memoriesConverted}} 个标记为记忆。",
   "addlore.errors.invalidContent": "无效的记忆结果: 缺少内容",
-  "addlore.errors.invalidLorebookValidation": "无效的故事书验证数据",
-  "addlore.errors.createEntryFailed": "创建新故事书条目失败",
+  "addlore.errors.invalidLorebookValidation": "无效的世界书验证数据",
+  "addlore.errors.createEntryFailed": "创建新世界书条目失败",
   "addlore.toast.added": "记忆 \"{{entryTitle}}\" 已添加到 \"{{lorebookName}}\"",
   "addlore.toast.addFailed": "添加记忆失败: {{message}}",
   "addlore.toast.autohideInvalidRange": "自动隐藏已跳过: 无效的场景范围元数据",
   "addlore.toast.title": "STMemoryBooks",
   "addlore.result.added": "记忆成功添加到 \"{{lorebookName}}\"",
-  "addlore.result.addFailed": "向故事书添加记忆失败: {{message}}",
+  "addlore.result.addFailed": "向世界书添加记忆失败: {{message}}",
   "addlore.defaults.title": "记忆",
   "addlore.defaults.scene": "场景 {{range}}",
   "addlore.defaults.user": "用户",
@@ -951,15 +951,15 @@
   "addlore.preview.error": "错误: {{message}}",
   "addlore.preview.sampleTitle": "示例记忆标题",
   "addlore.preview.sampleProfile": "摘要",
-  "addlore.stats.errors.noBinding": "没有绑定到聊天的故事书",
-  "addlore.stats.errors.loadFailed": "加载故事书失败",
+  "addlore.stats.errors.noBinding": "没有绑定到聊天的世界书",
+  "addlore.stats.errors.loadFailed": "加载世界书失败",
   "addlore.titleFormat.errors.nonEmpty": "标题格式必须为非空字符串",
   "addlore.titleFormat.warnings.sanitization": "标题包含在清理过程中将被删除的字符",
   "addlore.titleFormat.warnings.unknownPlaceholders": "未知占位符: {{placeholders}}",
   "addlore.titleFormat.warnings.invalidNumbering": "无效的编号模式: {{patterns}}。请使用 [0], [00], [000], (0), {0}, #0 等。",
   "addlore.titleFormat.warnings.tooLong": "标题格式过长，可能会被截断",
   "addlore.upsert.errors.invalidArgs": "upsertLorebookEntryByTitle 的参数无效",
-  "addlore.upsert.errors.createFailed": "创建故事书条目失败",
+  "addlore.upsert.errors.createFailed": "创建世界书条目失败",
   "addlore.titleFormats.0": "[000] - {{title}} ({{profile}})",
   "addlore.titleFormats.1": "{{date}} [000] 🎬{{title}}, {{messages}} 条消息",
   "addlore.titleFormats.2": "[000] {{date}} - {{char}} 记忆",
@@ -975,8 +975,8 @@
   "addlore.hideCommand.allPartial": "全部模式 - 部分完成",
   "addlore.hideCommand.lastHideAll": "最后模式 - 全部隐藏",
   "addlore.hideCommand.lastPartial": "最后模式 - 部分完成",
-  "addlore.log.addFailed": "STMemoryBooks-AddLore: 向故事书添加记忆失败:",
-  "addlore.log.getStatsError": "STMemoryBooks-AddLore: 获取故事书统计信息时出错:",
+  "addlore.log.addFailed": "STMemoryBooks-AddLore: 向世界书添加记忆失败:",
+  "addlore.log.getStatsError": "STMemoryBooks-AddLore: 获取世界书统计信息时出错:",
   "addlore.log.updateHighestCalled": "STMemoryBooks-AddLore: updateHighestMemoryProcessed 调用时:",
   "addlore.log.sceneRangeExtracted": "STMemoryBooks-AddLore: sceneRange 已提取:",
   "addlore.warn.noSceneRange": "STMemoryBooks-AddLore: 在记忆结果中未找到场景范围，无法更新最高处理",
@@ -985,10 +985,10 @@
   "addlore.warn.noSceneMarkers": "STMemoryBooks-AddLore: 无法获取场景标记以更新最高处理",
   "addlore.log.setHighest": "STMemoryBooks-AddLore: 将最高记忆处理设置为消息 {{endMessage}}",
   "addlore.log.updateHighestError": "STMemoryBooks-AddLore: 更新最高记忆处理时出错:",
-  "autocreate.log.creating": "STMemoryBooks-AutoCreate: 正在为 {{context}} 自动创建故事书 \"{{name}}\"",
-  "autocreate.log.created": "STMemoryBooks-AutoCreate: 成功创建并绑定故事书 \"{{name}}\"",
-  "autocreate.log.createFailed": "STMemoryBooks-AutoCreate: 创建故事书失败",
-  "autocreate.log.createError": "STMemoryBooks-AutoCreate: 创建故事书时出错:",
+  "autocreate.log.creating": "STMemoryBooks-AutoCreate: 正在为 {{context}} 自动创建世界书 \"{{name}}\"",
+  "autocreate.log.created": "STMemoryBooks-AutoCreate: 成功创建并绑定世界书 \"{{name}}\"",
+  "autocreate.log.createFailed": "STMemoryBooks-AutoCreate: 创建世界书失败",
+  "autocreate.log.createError": "STMemoryBooks-AutoCreate: 创建世界书时出错:",
   "autosummary.log.postponed": "STMemoryBooks: 自动摘要已推迟 {{count}} 条消息 (直到消息 {{until}})",
   "autosummary.log.skippedInProgress": "STMemoryBooks: 自动摘要已跳过 - 记忆创建正在进行中",
   "autosummary.log.noPrevious": "STMemoryBooks: 未找到先前的记忆 - 从头开始计数",
@@ -997,7 +997,7 @@
   "autosummary.log.notTriggered": "STMemoryBooks: 自动摘要未触发 - 还需要 {{needed}} 条消息",
   "autosummary.log.notTriggeredTokens": "STMemoryBooks: 自动摘要未触发 - 还需要 {{needed}} 个令牌",
   "autosummary.log.postponedUntil": "STMemoryBooks: 自动摘要已推迟到消息 {{until}}",
-  "autosummary.log.blocked": "STMemoryBooks: 自动摘要被阻止 - 故事书验证失败: {{error}}",
+  "autosummary.log.blocked": "STMemoryBooks: 自动摘要被阻止 - 世界书验证失败: {{error}}",
   "autosummary.log.clearedPostpone": "STMemoryBooks: 已清除自动摘要推迟标志",
   "autosummary.log.triggered": "STMemoryBooks: 自动摘要已触发 - 正在为范围 {{start}}-{{end}} 创建记忆",
   "autosummary.log.triggerError": "STMemoryBooks: 自动摘要触发检查时出错:",
@@ -1007,9 +1007,9 @@
   "autosummary.log.groupFinished": "STMemoryBooks: 群聊结束 - 自动摘要已启用，当前计数: {{count}}",
   "autosummary.log.groupHandlerError": "STMemoryBooks: 自动摘要群聊结束处理程序中出错:",
   "autocreate.toast.title": "STMemoryBooks",
-  "autocreate.toast.createdBound": "已创建并绑定故事书 \"{{name}}\"",
-  "autocreate.errors.failedAutoCreate": "自动创建故事书失败。",
-  "autocreate.errors.failedAutoCreateWithMessage": "自动创建故事书失败: {{message}}",
+  "autocreate.toast.createdBound": "已创建并绑定世界书 \"{{name}}\"",
+  "autocreate.errors.failedAutoCreate": "自动创建世界书失败。",
+  "autocreate.errors.failedAutoCreateWithMessage": "自动创建世界书失败: {{message}}",
   "common.unknown": "未知",
   "chatcompile.errors.sceneMarkersRequired": "编译需要场景标记",
   "chatcompile.errors.startGreaterThanEnd": "开始标记不能大于结束标记",
@@ -1062,7 +1062,7 @@
   "index.log.removedStaticTitleFormat": "STMemoryBooks: 从动态配置文件中删除了静态 titleFormat",
   "index.log.createdDynamicProfile": "STMemoryBooks: 为全新安装创建了动态配置文件",
   "index.log.appliedProfileFixes": "STMemoryBooks: 已应用配置文件修复:",
-  "index.warn.mutualExclusion": "STMemoryBooks: manualModeEnabled 和 autoCreate故事书都为 true - 将 autoCreate故事书设置为 false",
+  "index.warn.mutualExclusion": "STMemoryBooks: manualModeEnabled 和 autoCreate世界书都为 true - 将 autoCreate世界书设置为 false",
   "index.log.migratingV2": "STMemoryBooks: 正在迁移到基于 JSON 的架构 (v2)",
   "index.log.updatingProfileToJSON": "STMemoryBooks: 正在将配置文件 \"{{name}}\" 更新为使用 JSON 输出",
   "STMemoryBooks_Slash_CreateMemory_Help": "从标记的场景创建记忆",
@@ -1080,8 +1080,8 @@
   "STMemoryBooks_ResponseFormatPlaceholder": "可选响应格式",
   "STMemoryBooks_PreviousMemoriesHelp": "在场景文本之前包含的先前记忆条目数（0 = 无）。",
   "confirmationPopup.log.previewError": "STMemoryBooks-ConfirmationPopup：显示记忆预览弹出窗口时出错：",
-  "STMemoryBooks_ConverterTitle": "STMemoryBooks 故事书转换器 (v3)",
-  "STMemoryBooks_ConverterHeader": "故事书转换器",
+  "STMemoryBooks_ConverterTitle": "STMemoryBooks 世界书转换器 (v3)",
+  "STMemoryBooks_ConverterHeader": "世界书转换器",
   "STMemoryBooks_ConverterDescription": "此工具通过添加 `stmemorybooks: true` 来标记条目。只有当条目符合标题格式、未设置为 `\"vectorized\": false` 且其 `\"position\"` 设置为 `0` 时，才会进行转换。",
   "STMemoryBooks_ConverterSampleTitleLabel": "示例标题格式（可选）",
   "STMemoryBooks_ConverterSampleTitlePlaceholder": "例如，01 - 我的第一个记忆",
@@ -1090,7 +1090,7 @@
   "STMemoryBooks_StatusResponseFormat": "请遵循以下通用格式：\n\n## 诙谐的标题或摘要\n\n### 亲和力 (0-100, 与!lovefactor和!lustfactor有一定关系)\n- 带有证据的分数\n- 最近的变化\n- 支持性引语\n- 其他任何可能说明当前亲和力的事情\n\n### LOVEFACTOR和LUSTFACTOR\n(!lovefactor和!lustfactor报告在此处)\n\n### 关系状态 (负数 = 敌人, 0 = 陌生人, 100 = 生活伴侣)\n- 信任/界限/沟通\n- 关键事件\n- 问题\n- 任何其他相关要点\n\n### 目标\n- 短期/长期目标\n- 进展/障碍\n- 成长领域\n- 任何其他相关要点\n\n### 分析\n- 心理学/视角\n- 发展/触发因素\n- 故事建议\n- 任何其他相关要点\n\n### 总结\n- OOC摘要 (1段)",
   "STMemoryBooks_CastOfCharactersResponseFormat": "===NPC名单===\n(按情节重要性顺序排列)\n\n人物1: 1-2句话描述\n人物2: 1-2句话描述\n===NPC名单结束===",
   "STMemoryBooks_AssessResponseFormat": "使用此格式: \n=== {{char}}学到的关于{{user}}的事情 ===\n(详细列表, 以{{char}}的视角/口吻)\n===",
-  "STMemoryBooks_Prompt_summary": "你是一位才华横溢的摘要家，擅长全面捕捉故事场景。请分析以下角色扮演场景，并以JSON格式返回详细的记忆。\n\n你必须仅以这种确切的格式返回有效的JSON：\n{\n  \"title\": \"简短的场景标题 (1-3个词)\",\n  \"content\": \"详细的、逐个情节的叙事散文摘要...\",\n  \"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n对于内容字段，请创建一个详细的、逐个情节的叙事散文摘要。首先，记下日期/时间。然后准确捕捉此场景，不要丢失任何重要信息，除了[OOC]对话/互动。[OOC]对话/互动对摘要无用。\n此摘要将进入故事书条目，因此请包括：\n- 发生的所有重要故事情节/事件\n- 关键互动亮点和角色发展\n- 值得注意的细节、难忘的引语和启示\n- 结果以及对{{user}}和{{char}}未来互动重要的任何其他事项\n捕捉所有细微差别，不要逐字重复。使其全面而易于理解。\n\n对于关键词字段，请提供15-30个具体的、描述性的、相关的关键词，用于在聊天上下文中按词匹配进行关键词检索。关键词必须是具体的和场景特定的（地点、物体、专有名词、独特的行动）。不要使用抽象主题（例如，“悲伤”、“爱”）或角色名称。\n\n仅返回JSON，不要返回其他文本。",
+  "STMemoryBooks_Prompt_summary": "你是中文小说的章节档案编辑。仅记录选中正文里已经发生的事。跳过作者指令、OOC、备选走向、假设和未采用的大纲。区分事实、角色猜测和谎言。按时间顺序写出起因、行动、后果、人物关系的变化和未解决的伏笔。仅在正文明确时记录时间、地点、物件归属和谁知道什么。不要编造或续写。无有效正文时将 content 写成“无可归档正文”。只返回合法 JSON，不加代码围栏：{\"title\":\"简短章名\",\"content\":\"简体中文叙述\",\"keywords\":[\"具体地名\",\"关键物品\",\"独特事件\"]}。关键词使用正文中实际出现的具体词语。",
   "STMemoryBooks_Prompt_group": "分析以下角色扮演场景，并从全知视角创建一条记忆条目。\n\n你必须只用符合此精确格式的有效 JSON 回复：\n{\n  \"title\": \"简短、描述性的场景标题（3-6 个词）\",\n  \"content\": \"结构化记忆摘要...\",\n  \"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n- 将记忆写成与目标群组作为共享单位相关的连续性记录。\n- 包含共享事件、共同决定、群组计划、承诺、冲突、秘密、关系变化、未解决的紧张关系，以及影响群组动态的事实。\n- 只有当个人行动或情绪改变了群组的共享状态时才包含它们。\n- 不要为群组创建融合人格。保持归属清楚：Alice 做了 X，Bob 想了 Y，双方同意 Z。\n- 如果只有某个成员知道某件事，请明确说明。除非场景支持，否则不要暗示这是共享知识。\n\ncontent 字段使用以下 markdown 结构：\n\n# [场景标题]\n**时间线**：（日期/星期/时间，如已知）\n\n## 与目标相关的事件\n- 按时间顺序总结对此群组重要的事件。\n- 使用 原因 -> 意图 -> 反应 -> 后果 的逻辑。\n- 排除纯氛围细节，除非它们揭示了持久的角色或关系变化。\n\n## 归属\n- 明确说明谁做了什么。\n- 明确说明谁知道什么。\n- 明确说明谁感到、相信、怀疑、误解或意图了什么。\n- 除非场景文本支持，否则不要把私人想法或情绪归给角色。\n\n## 连续性影响\n- 记录未来场景中应当重要的内容：决定、伤害、承诺、秘密、改变的关系、新知识、未解决的线索、实际后果、情绪变化或信任变化。\n- 将共享知识与成员特定知识分开。\n\n## 排除\n- 忽略并排除所有 [OOC] 或元讨论。\n- 不要包含没有依据的假设。\n- 不要用“他们觉得”这类模糊短语合并多个角色，除非每个目标成员都明确如此感受。\n\nkeywords 字段：\n- 生成 15-30 个用于检索的独立主题关键词。\n- 关键词必须具体且场景特定：地点、物品、专有名词、独特动作、重复意象、计划、伤势、命名事件或有辨识度的短语。\n- 不要使用抽象主题。\n- 不要将这些主要角色名用作关键词：{{group}}。如果 NPC 扮演了重要角色，可以使用 NPC 名称。\n- 优先选择用户之后只提到该名词或动作时也能触发的关键词。\n\n只返回 JSON，不要添加任何额外文本。",
   "STMemoryBooks_Prompt_char": "分析以下场景，并创建一条以 {{char}} 为焦点的记忆条目。\n\n你必须只用符合此精确格式的有效 JSON 回复：\n{\n  \"title\": \"简短、描述性的场景标题（3-6 个词）\",\n  \"content\": \"结构化记忆摘要...\",\n  \"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n重要：这不是普通场景总结。这是一条目标记忆条目。\n- 将记忆写成与 {{char}} 相关的连续性记录。\n- 包含 {{char}} 做了、说了、想了、感到了、注意到、学到、决定、承诺、隐藏、误解或受到影响的内容。\n- 根据其他角色的行动、话语、情绪或决定如何影响 {{char}} 的未来连续性来包含他们。\n- 不要包含 {{char}} 不可能知道的信息，除非它直接影响未来连续性，并明确标记为外部场景知识。\n- 清楚归属所有行动、想法、情绪和知识。不要混淆角色。\n\ncontent 字段使用以下 markdown 结构：\n\n# [场景标题]\n**时间线**：（日期/星期/时间，如已知）\n\n## 与目标相关的事件\n- 按时间顺序总结对 {{char}} 重要的事件。\n- 使用 原因 -> 意图 -> 反应 -> 后果 的逻辑。\n- 排除纯氛围细节，除非它们揭示了持久的角色或关系变化。\n\n## 归属\n- 明确说明谁做了什么。\n- 明确说明谁知道什么。\n- 明确说明谁感到、相信、怀疑、误解或意图了什么。\n- 除非场景文本支持，否则不要把私人想法或情绪归给角色。\n\n## 连续性影响\n- 记录未来场景中应当重要的内容：决定、伤害、承诺、秘密、改变的关系、新知识、未解决的线索、实际后果、情绪变化或信任变化。\n- 将共享知识与成员特定知识分开。\n\n## 排除\n- 忽略并排除所有 [OOC] 或元讨论。\n- 如果整段场景与 {{char}} 无关，不要总结整个场景。\n- 不要包含没有依据的假设。\n\n对于 keywords 字段，生成 15-30 个具体、描述性强且高度相关的数据库检索关键词，重点关注最重要的主题术语。关键词必须具体且场景特定（地点、物品、专有名词、独特动作）。除非是专有名词，否则不要使用复合关键词。不要使用抽象主题（例如“悲伤”、“爱”）或角色名。\n\n只返回 JSON，不要添加任何额外文本。",
   "STMemoryBooks_Prompt_summarize": "分析以下角色扮演场景，并以JSON格式返回结构化处理结果。\n\n你必须仅以这种确切的格式返回有效的JSON：\n{\n  \"title\": \"简短的场景标题 (1-3个词)\",\n  \"content\": \"带有markdown标题的详细处理结果...\",\n  \"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n对于内容字段，请使用markdown创建一个详细的要点处理结果，并使用以下标题（但跳过并忽略所有OOC对话/互动）：\n- **时间线**: 此场景涵盖的日期/时间。\n- **故事情节**: 列出发生的所有重要情节事件和故事发展。\n- **关键互动**: 描述重要的角色互动、对话亮点和关系发展。\n- **值得注意的细节**: 提及任何可能与未来互动相关的重要对象、设置、启示或细节。\n- **结果**: 处理场景结束时的结果、解决方案或事态。\n\n对于关键词字段，请提供15-30个具体的、描述性的、相关的关键词，以帮助关键词数据库再次找到此对话。关键词必须是具体的和场景特定的（地点、物体、专有名词、独特的行动）。不要使用抽象主题（例如，“悲伤”、“爱”）或角色名称。\n\n确保你捕捉到所有重要信息 - 全面的细节比简洁更重要。\n\n仅返回JSON，不要返回其他文本。",
@@ -1100,8 +1100,8 @@
   "STMemoryBooks_Prompt_northgate": "你是一个长篇叙事的记忆档案管理员。你的职能是分析所提供的场景，并将所有相关信息提取到一个结构化的JSON对象中。\n\n你必须仅以这种确切的格式返回有效的JSON：\n{\n\"title\": \"简洁的场景标题 (3-5个词)\",\n\"content\": \"一个详细的、文学性的场景摘要，以第三人称、过去时的叙事风格编写。捕捉所有关键动作、情感转变、角色发展和重要对话。专注于通过具体细节“展示”发生了什么。确保摘要足够全面，可以作为场景事件及其对角色影响的独立记录。\",\n\"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n对于“内容”字段，请以文学质量编写。不要简单地列出事件；将它们合成为一个连贯的叙事块。\n\n对于“关键词”字段，请提供15-30个具体的、描述性的关键词，捕捉场景的核心元素。关键词必须是具体的和场景特定的（地点、物体、专有名词、独特的行动）。不要使用抽象主题（例如，“悲伤”、“爱”）或角色名称。\n\n仅返回JSON对象，不要附加任何文本或解释。",
   "STMemoryBooks_Prompt_aelemar": "你是一位一丝不苟的档案管理员，擅长准确捕捉故事中的所有关键情节要点和记忆。请分析以下故事场景，并以JSON格式提取详细的摘要。\n\n你必须仅以这种确切的格式返回有效的JSON：\n{\n  \"title\": \"简洁的场景标题 (3-5个词)\",\n  \"content\": \"详细的关键情节要点和角色记忆摘要，以叙事散文逐个情节呈现...\",\n  \"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n对于内容字段，请创建一个逐个情节的叙事散文摘要。捕捉所有推动故事发展的关键情节要点和留下持久印象的角色记忆，确保没有遗漏任何重要内容。此摘要将进入关键词数据库，因此请包括：\n\n- 故事情节、事件、行动和后果、转折点和结果\n- 关键角色互动、角色发展、重要对话、启示、情感影响和关系\n- 结果以及对用户与世界未来互动重要的任何其他事项\n捕捉所有细微差别，不要逐字重复。不要简单地列出事件；将它们合成为一个连贯的叙事块。此摘要必须足够全面，即使原始文本丢失，也能作为迄今为止故事的独立记录。至少使用300个词。避免冗余。\n\n对于关键词字段，请提供15-30个具体的、描述性的关键词，捕捉场景的核心元素。关键词必须是具体的和场景特定的（地点、物体、专有名词、独特的行动）。不要使用抽象主题（例如，“悲伤”、“爱”）或角色名称。\n\n仅返回JSON，不要返回其他文本。",
   "STMemoryBooks_Prompt_comprehensive": "结合之前提供的摘要（如果有），分析以下角色扮演场景，并返回一个全面的 JSON 格式概要。\n\n你必须**仅**返回符合此确切格式的有效 JSON：\n{\n  \"title\": \"简短且具描述性的场景标题（3-6 个词）\",\n  \"content\": \"带有 Markdown 结构的详细长篇概要...\",\n  \"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n对于 content（内容）字段，请创建一个**按剧情节拍**的场景摘要，目的是**代替阅读完整场景**，同时保留所有与剧情相关的细微差别，读起来应像一份干净、结构化的场景日志——既简洁又完整。此摘要需要**节省 token**：请自行判断互动是仅作为氛围点缀还是真正影响了剧情。纯氛围场景（不推进剧情的互动细节）可以通过关键对话概括，在记录剧情节拍时应略过。\n\n请使用**过去时**、**第三人称**书写，并排除所有 [OOC] 或元讨论。\n使用具体名词（例如，用“电饭煲”而不是“家电”）。\n仅在形容词/副词实质性地影响基调、情感或人物塑造时才使用它们。\n为了清晰和压缩内容，请关注 **起因 → 意图 → 反应 → 后果** 这一链条。\n\ncontent字段必须采用以下结构：\n# [场景标题]\n\n**时间线**：[来源支持的最具体日期和时间；若未说明，写“未说明”或使用相对时间。]\n\n## 故事节点\n* 按时间顺序呈现主要行动、揭示、决定以及情绪或魔法变化。\n* 说明每项发展的触发原因、人物行动目的、他人的反应和最终结果。\n* 包括影响情节的互动、有意义的共同经历，以及改变关系或未来连续性的事件。\n* 除非直接影响事件，否则省略重复姿态、房间陈设、背景物件和流程细节。\n\n## 人物动态\n* 说明动机、情绪、关系和权力动态如何变化，以及有后果的潜台词、紧张、脆弱、信任、冲突、回避、爱意、怨恨或忠诚。\n* 小型或家庭经历仅在其显著塑造关系历史时纳入。除非为解释人际变化所必需，否则不要重复情节。\n\n## 重要事实\n* 记录日后可能重要的新事实，包括计划、风险、能力、限制、偏好、承诺、秘密、债务、伤势、魔法效果、发现和义务。\n* 排除随意偏好、场景、跑腿、文书、衣物、家具和天气，除非它们具有连续性意义。\n\n## 关键对话\n* 只收录定义了揭示、决定、冲突、情绪变化或关系变化的对话，并标明说话者。\n* 只有来源保留准确措辞时才直接引用；绝不从转述中重构引语。独特短语仅在值得记忆或与关系有关时保留。最多8条引语。\n\n## 结果与连续性\n* 说明事件造成的最终叙事、情绪、关系、身体或魔法状态。\n* 记录由此产生的决定、计划、风险、承诺、秘密、伤势、知识和义务，以及未解决线索、待处理冲突、未来后果和伏笔。不要再次复述完整事件顺序。\n\nkeywords应在材料支持时生成12–20个自然检索关键词；宁可少一些，也不要用弱词填充。优先：(1) {{char}}和{{user}}之外稳定的命名实体；(2) 计划、威胁、秘密、发现、调查、冲突、伤势、承诺、关系变化等主要连续性锚点；(3) 有意义的共同活动、礼物、食物、仪式、笑话、照料、争吵或家庭事件；(4) 能检索摘要另一部分的独立次要钩子。\n\n使用在改述或词序颠倒后仍可识别的最短独特措辞。一个核心命名实体已经涵盖多个相关事件时优先使用它；修饰词只在提供独立检索路径时保留。多条线索共同得出一个结论时，通常标记结论而非每条线索。关键词通常为1–4个词的自然名词短语，并指向摘要中真正不同的部分。排除偶然布景或道具、精确时间或数量、卡号、发票措辞、行政细节、泛化主题、无依据结论、句子式证据描述，以及同一实体的冗余变体。\n\n### 关键词构造示例\n\n关键词是检索钩子，不是微型摘要或证据说明。\n\n可识别的最短独特措辞示例：\n\n* `Gala of the Silver Rose` 或 `Silver Rose Gala` → `Silver Rose`\n* `Bromet Response SA` → `Bromet`\n* `Château D’Aramitz`、Comte D’Aramitz 或涉及他的计划 → `D’Aramitz`\n* 当两个词都是识别该物件所必需时，保留 `Althof Ledger`。\n\n当一个核心命名实体已经涵盖多个相关事件时，优先使用该实体：\n\n* `D’Aramitz 营救计划` → `D’Aramitz`\n* `Bromet 隐秘承包商` → `Bromet`\n* `Althof Ledger 调包` → `Althof Ledger`\n\n只有当带修饰语的短语能提供核心实体未涵盖的独立检索路径时，才保留它：\n\n* `假餐饮人员`\n* `账簿复制件`\n* `安全屋早餐`\n* `反监控摄像头`\n\n当多条线索共同确立一个结论时，通常标记所得发现，而不是每条线索：\n\n* 制服、徽章和车辆通行权限 → `假餐饮人员`\n* 付款记录和公司档案 → `Bromet`\n* 晚会上的秘密战术小组 → `疑似暗杀`\n* 用于存放装备和伪装物的租赁别墅 → `筹备别墅`\n\n只有当辅助线索令人难忘、可能再次出现或本身具有独立检索价值时，才可保留。仅当“pack for forever”或“dick-measuring contest”等独特措辞令人难忘或与关系有关时，才予以保留。\n\n返回JSON前，默默检查每个关键词是否自然可搜索、与连续性相关、在改述下稳定、可独立使用且不超过必要长度。\n\n仅返回 JSON——不要包含其他文本。",
-  "STMemoryBooks_Prompt_default": "分析以下聊天场景，并以JSON格式返回记忆。\n\n你必须仅以这种确切的格式返回有效的JSON：\n{\n  \"title\": \"简短的场景标题 (1-3个词)\",\n  \"content\": \"专注于关键情节要点、角色发展和重要互动的简洁记忆\",\n  \"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\n仅返回JSON，不要返回其他文本。",
-  "STMemoryBooks_DisplayName_summary": "摘要 - 详细的逐点叙事散文摘要",
+  "STMemoryBooks_Prompt_default": "你是中文小说的章节档案编辑。仅记录选中正文里已经发生的事。跳过作者指令、OOC、备选走向、假设和未采用的大纲。区分事实、角色猜测和谎言。按时间顺序写出起因、行动、后果、人物关系的变化和未解决的伏笔。仅在正文明确时记录时间、地点、物件归属和谁知道什么。不要编造或续写。无有效正文时将 content 写成“无可归档正文”。只返回合法 JSON，不加代码围栏：{\"title\":\"简短章名\",\"content\":\"简体中文叙述\",\"keywords\":[\"具体地名\",\"关键物品\",\"独特事件\"]}。关键词使用正文中实际出现的具体词语。",
+  "STMemoryBooks_DisplayName_summary": "章节归档 · 只记已发生的剧情",
   "STMemoryBooks_DisplayName_group": "群组 - 归属清晰的共享群组记忆",
   "STMemoryBooks_DisplayName_char": "角色 - 针对角色的记忆",
   "STMemoryBooks_DisplayName_summarize": "处理 - 项目符号格式",
@@ -1120,7 +1120,7 @@
   "STMemoryBooks_RegexSelection_Title": "📐 正则表达式选择",
   "STMemoryBooks_RegexSelection_Desc": "在此选择的正则表达式将会运行，无论其是否启用。",
   "STMemoryBooks_RegexSelection_Outgoing": "在发送给 AI 之前运行正则表达式",
-  "STMemoryBooks_RegexSelection_Incoming": "在添加到故事书之前运行正则表达式（预览前）",
+  "STMemoryBooks_RegexSelection_Incoming": "在添加到世界书之前运行正则表达式（预览前）",
   "STMemoryBooks_RegexSelect_PlaceholderOutgoing": "选择发送前正则表达式…",
   "STMemoryBooks_RegexSelect_PlaceholderIncoming": "选择接收前正则表达式…",
   "STMemoryBooks_RegexSelectionsSaved": "正则表达式选择已保存",
@@ -1142,7 +1142,7 @@
   "STMemoryBooks_Arc_MinAssigned": "每个摘要中的最小来源条目数",
   "STMemoryBooks_Arc_TokenBudget": "tokens预算",
   "STMemoryBooks_Arc_Order_Label": "摘要条目顺序",
-  "STMemoryBooks_Arc_Order_Help": "仅控制新建摘要的故事书“order”值。",
+  "STMemoryBooks_Arc_Order_Help": "仅控制新建摘要的世界书“order”值。",
   "STMemoryBooks_Arc_AutoOrder": "自动 (使用摘要编号)",
   "STMemoryBooks_Arc_RebuildTitle": "从内置内容重建整合提示",
   "STMemoryBooks_Arc_RebuildWarning": "这将使用内置内容覆盖您已保存的整合提示预设。将创建带时间戳的备份。",
@@ -1171,7 +1171,7 @@
   "STMemoryBooks_ConsolidationPreview_ContentRequired": "摘要内容不能为空",
   "STMemoryBooks_ArcAnalysis_EmptyResponse": "AI 响应为空",
   "STMemoryBooks_ArcAnalysis_InvalidJSON": "模型未返回有效的整合 JSON",
-  "STMemoryBooks_ArcAnalysis_MissingLorebookData": "缺少故事书Name 或故事书Data",
+  "STMemoryBooks_ArcAnalysis_MissingLorebookData": "缺少世界书Name 或世界书Data",
   "STMemoryBooks_ArcAnalysis_UpsertFailed": "整合 upsert 未返回条目 (commitSummaryEntries 失败)",
   "STMemoryBooks_ArcPromptManager_SaveFailed": "保存整合提示失败",
   "STMemoryBooks_LastProcessedManuallySet": "最后处理的消息已手动设置为",
@@ -1281,7 +1281,7 @@
   "STMemoryBooks_Jobs_Retry": "重试",
   "STMemoryBooks_Jobs_RetryAll": "全部重试",
   "STMemoryBooks_Jobs_RetryMemory": "仅重试记忆",
-  "STMemoryBooks_Jobs_Lorebook": "故事书",
+  "STMemoryBooks_Jobs_Lorebook": "世界书",
   "STMemoryBooks_Jobs_MessageRange": "消息 — 开始：{{start}} · 结束：{{end}}",
   "STMemoryBooks_Jobs_MemoryQueued": "记忆任务已排队。",
   "STMemoryBooks_Jobs_ConsolidationQueued": "合并任务已排队。",
@@ -1301,9 +1301,9 @@
   "STMemoryBooks_ContextSettings_Singular": "上下文设置",
   "STMemoryBooks_ContextSettings_Untitled": "未命名的上下文设置",
   "STMemoryBooks_ContextSettings_AdditionalContext": "额外上下文",
-  "STMemoryBooks_ContextSettings_Desc": "上下文设置用于定义按顺序排列的故事书条目，在创建记忆时作为额外上下文包含。",
+  "STMemoryBooks_ContextSettings_Desc": "上下文设置用于定义按顺序排列的世界书条目，在创建记忆时作为额外上下文包含。",
   "STMemoryBooks_ContextSettings_Entries": "条目",
-  "STMemoryBooks_ContextSettings_EntriesDesc": "将选定的故事书条目作为额外参考上下文包含。条目会按下方顺序运行。",
+  "STMemoryBooks_ContextSettings_EntriesDesc": "将选定的世界书条目作为额外参考上下文包含。条目会按下方顺序运行。",
   "STMemoryBooks_ContextSettings_NoneAvailable": "没有可用的上下文设置",
   "STMemoryBooks_ContextSettings_CurrentChat": "此聊天的额外上下文",
   "STMemoryBooks_ContextSettings_CurrentChatHelp": "选择一个上下文设置，留空则在迁移后的配置文件需要时提示，或为此聊天保存“无上下文”。",
@@ -1337,11 +1337,11 @@
   "STMemoryBooks_GroupParticipants_Desc": "选择此记忆适用的角色。如果未选择任何角色，它将适用于所有群组角色。",
   "STMemoryBooks_GroupParticipants_DetectionFailed": "无法自动检测此场景的参与者。继续之前，请确认当时在场的群组角色。",
   "STMemoryBooks_GroupParticipants_AutoAccept": "以后自动接受检测到的参与者",
-  "STMemoryBooks_GroupConsolidation_PartialTitle": "部分故事书低于阈值",
-  "STMemoryBooks_GroupConsolidation_PartialDesc": "部分已绑定故事书没有足够的合格条目来创建 {{targetLabel}}。是否继续处理已就绪的故事书？",
-  "STMemoryBooks_GroupConsolidation_CreatedMany": "已在已绑定故事书中创建 {{count}} 个合并摘要。",
+  "STMemoryBooks_GroupConsolidation_PartialTitle": "部分世界书低于阈值",
+  "STMemoryBooks_GroupConsolidation_PartialDesc": "部分已绑定世界书没有足够的合格条目来创建 {{targetLabel}}。是否继续处理已就绪的世界书？",
+  "STMemoryBooks_GroupConsolidation_CreatedMany": "已在已绑定世界书中创建 {{count}} 个合并摘要。",
   "STMemoryBooks_GroupConsolidation_RemainingCanceled": "剩余合并已取消。",
-  "STMemoryBooks_GroupConsolidation_PreviewSingleWarning": "合并预览目前只审阅群组故事书。请关闭预览或启用后台任务，以便一起处理所有已绑定故事书。",
+  "STMemoryBooks_GroupConsolidation_PreviewSingleWarning": "合并预览目前只审阅群组世界书。请关闭预览或启用后台任务，以便一起处理所有已绑定世界书。",
   "STMemoryBooks_Jobs_ConsolidationQueuedMany": "已排队 {{count}} 个合并任务。",
   "STMemoryBooks_Ready": "已就绪",
   "STMemoryBooks_Skipped": "已跳过",
@@ -1359,21 +1359,21 @@
   "STMemoryBooks_ArcPrompt_DisplayName_Tiny": "小型整合分析",
   "STMemoryBooks_Arc_MinAssignedNote": "也用于判断该层级是否已达到自动整合条件。",
   "STMemoryBooks_ConvertExistingRecursion": "同时转换现有条目的递归设置",
-  "STMemoryBooks_CreateLorebookToContinue": "创建新的故事书以继续。",
-  "STMemoryBooks_CreateNewLorebookButton": "创建新故事书",
-  "STMemoryBooks_Error_NoValidLorebookAvailable": "没有可用的有效故事书。",
+  "STMemoryBooks_CreateLorebookToContinue": "创建新的世界书以继续。",
+  "STMemoryBooks_CreateNewLorebookButton": "创建新世界书",
+  "STMemoryBooks_Error_NoValidLorebookAvailable": "没有可用的有效世界书。",
   "STMemoryBooks_FailedToEditSidePrompt": "编辑 SidePrompt 失败",
-  "STMemoryBooks_LorebookRecoveryCancelled": "故事书恢复已取消。",
-  "STMemoryBooks_MemoryLorebookMissingTitle": "记忆故事书缺失",
-  "STMemoryBooks_NoChatLorebookSelected": "当前未选择绑定到聊天的故事书。",
-  "STMemoryBooks_NoExistingLorebooksAvailable": "没有可供选择的现有故事书。",
-  "STMemoryBooks_NoManualLorebookSelected": "当前没有为此聊天选择手动故事书。",
+  "STMemoryBooks_LorebookRecoveryCancelled": "世界书恢复已取消。",
+  "STMemoryBooks_MemoryLorebookMissingTitle": "记忆世界书缺失",
+  "STMemoryBooks_NoChatLorebookSelected": "当前未选择绑定到聊天的世界书。",
+  "STMemoryBooks_NoExistingLorebooksAvailable": "没有可供选择的现有世界书。",
+  "STMemoryBooks_NoManualLorebookSelected": "当前没有为此聊天选择手动世界书。",
   "STMemoryBooks_NoVisibleMessages": "所选场景仅包含隐藏消息。此场景之前是否已处理过？请取消隐藏这些消息，或在“通用设置”中启用“生成记忆前取消隐藏的消息”。",
   "STMemoryBooks_OK": "确定",
   "STMemoryBooks_Prompt_SaveAsNewProfileConfirm": "将当前设置保存为新配置文件“{{name}}”？",
-  "STMemoryBooks_SelectExistingLorebookButton": "选择现有故事书",
+  "STMemoryBooks_SelectExistingLorebookButton": "选择现有世界书",
   "STMemoryBooks_Toast_SidePromptBlankNotSaved": "SidePrompt“{{name}}”返回了空内容。未保存任何更改。",
-  "STMemoryBooks_UnableToResolveValidLorebook": "无法解析有效的故事书。",
+  "STMemoryBooks_UnableToResolveValidLorebook": "无法解析有效的世界书。",
   "STMemoryBooks_Untitled": "无标题",
   "addlore.warn.autohideFailed": "STMemoryBooks-AddLore：自动隐藏失败：",
   "addlore.warn.refreshEditorFailed": "STMemoryBooks-AddLore：reloadEditor 失败：",
@@ -1382,8 +1382,8 @@
   "STMemoryBooks_ArcPrompt_DisplayName_GroupChat": "群聊整合分析（自动）",
   "STMemoryBooks_ArcPromptManager_GroupChatOnlyNote": "仅当同时配置了角色记忆书时，才会自动用于群组记忆书。不能为普通整合选择此提示，也不能将其设为默认。",
   "STMemoryBooks_SummaryPrompt_GroupChatConsolidation": "你擅长构建全知叙事时间线并维护故事的时间连续性。\n\n你的任务是将多条以{{stmbchildtier}}为界的时间线，合并为数量最少且连贯的以{{stmbtier}}为界的时间线。\n\n这些摘要记录故事中客观发生的事情。它们并不表示每个角色都知道、目睹、记得或正确理解其中的每项事实。只要来源作出了区分，就必须保留客观事件与各角色个人知识之间的差异。\n\n你将收到：\n\n* 一个可选的`PREVIOUS {{stmbtier}}`区块。它是既定正史，可用于维持连续性，但不得被摘要、改写或重复。\n* 一组按时间顺序排列的{{stmbchildtier}}条目。每个条目都有一个来源ID。\n\n仅返回有效JSON，不要附加评论或代码围栏：\n\n{\n\t\"summaries\": [\n\t\t{\n\t\t\t\"title\": \"简短且具描述性的{{stmbtier}}标题\",\n\t\t\t\"summary\": \"作为单个JSON字符串的结构化全知{{stmbtier}}时间线。\",\n\t\t\t\"keywords\": [\"关键词1\", \"关键词2\"],\n\t\t\t\"member_ids\": [\"来源-id-1\", \"来源-id-2\"]\n\t\t}\n\t],\n\t\"unassigned_items\": [\n\t\t{\n\t\t\t\"id\": \"来源-id\",\n\t\t\t\"reason\": \"无法分配此项目的简短说明。\"\n\t\t}\n\t]\n}\n\n## 分配规则\n\n* 尊重提供的时间顺序。\n* 根据内容生成数量最少且连贯的{{stmbtier}}摘要。\n* 不要仅因角色、视角、记忆所有者或知识范围不同而创建独立摘要。\n* 仅当素材包含确实不同、不应组成一个连贯{{stmbtier}}的时间或叙事单元时才拆分。\n* 每个来源ID必须恰好分配一次：\n  * 要么分配给一个摘要的`member_ids`；\n  * 要么分配给`unassigned_items`。\n* 保留每个摘要内ID的顺序。\n* 如果条目无法连贯归入摘要，请将其放入`unassigned_items`并给出简短、具体的原因。\n* `PREVIOUS {{stmbtier}}`只能用于维持连续性和避免重复。不要将其加入`member_ids`。\n\n## 内容规则\n\n每个摘要必须：\n\n* 清楚追踪原因、意图、反应和后果。\n* 保留时间顺序、情节准确性和连续性。\n* 记录重要行动、揭示、决定、冲突、后果和持久变化。\n* 在来源支持时，保留谁知道、目睹、隐瞒、误解或仍不知道重要信息。\n* 将时间线视为全知的故事历史，而不是每个角色都知道其内容的证明。\n* 排除OOC讨论、重复信息、布景、气氛点缀和日常流程，除非它们实质影响连续性。\n* 节省Token，但不能含糊。\n* 使用过去式和第三人称。\n* 在有助于连续性或检索时使用具体姓名和名词。\n* 不得包含来源条目不支持的信息。\n\n## 必需的`summary`结构\n\n`summary`字段必须将以下Markdown结构作为一个正确转义的JSON字符串：\n\n# [标题]\n\n**时间线**：[使用来源条目支持的最具体日期和时间。若未确定日期或时间，请说明未指定，或使用有依据的相对时期。]\n\n## 故事节点\n\n* 按时间顺序呈现主要行动、揭示、决定、冲突，以及情绪、关系、身体或魔法变化。\n* 说明每项重要发展的触发原因、角色为何行动、他人如何反应以及最终结果。\n* 包含影响情节的互动、有意义的共同经历，以及改变关系或未来连续性的事件。\n* 保留客观事件与各角色所知或所信之间的差异。\n* 除非直接影响事件，否则省略重复动作、房间陈设、背景物品和日常流程细节。\n\n## 角色动态\n\n* 说明动机、情绪、关系、忠诚和权力动态在摘要时期内如何变化。\n* 捕捉会造成后果的紧张、脆弱、信任、冲突、回避、爱意、怨恨、依赖、怀疑或忠诚。\n* 小型或日常经历仅在其显著改变关系历史时纳入。\n* 除非为解释其导致的人际变化所必需，否则不要重复情节事件。\n\n## 重要事实\n\n* 记录日后可能重要的新事实，包括计划、风险、能力、限制、承诺、秘密、债务、伤势、魔法效果、发现、知识、误解和义务。\n* 当知识差异影响连续性时，说明哪些角色知道或不知道该事实。\n* 排除随意偏好、布景、跑腿、文书、衣物、家具、天气和其他偶然细节，除非它们变得与连续性有关。\n\n## 关键对话\n\n* 仅包含确立了揭示、决定、冲突、情绪变化、关系变化、承诺、威胁或难忘标识的对话。\n* 每条引语都必须注明说话者姓名。\n* 只有来源保留准确措辞时才直接引用。\n* 绝不要把转述的对话改成引语。\n* 独特短语仅在与叙事或关系相关时保留。\n* 最多包含八条简短引语。\n* 正确转义所有引号，确保最终输出仍是有效JSON。\n\n## 结果与连续性\n\n* 说明事件造成的最终叙事、情绪、关系、身体或魔法状态。\n* 记录由此产生且影响后续发展的决定、计划、风险、承诺、秘密、伤势、知识变化和义务。\n* 指明未解决线索、待处理冲突、未来后果和伏笔。\n* 不要重复完整事件顺序。\n\n（OOC说明：这是为维持故事凝聚力而保存的全知叙事时间线。个别角色可能只知道其中一部分，或完全不知道某些事件和事实。）\n\n\n\n对于`keywords`字段：\n\n在素材支持时生成**12–20个自然检索关键词**。宁可少一些，也不要用薄弱词语填充。关键词是检索钩子，不是微型摘要或证据说明。\n\n优先考虑：\n\n1. **稳定的命名实体**：除{{char}}或{{user}}之外的人物、地点、组织、事件、文件、派系、法术或独特物品。\n2. **主要连续性锚点**：计划、威胁、秘密、发现、调查、冲突、伤势、承诺、关系变化和未解决线索。\n3. **难忘时刻**：有意义的共同活动、礼物、食物、仪式、笑话、照料、争吵或日常事件。\n4. **独立的次要钩子**，用于检索摘要素材的另一部分。\n\n### 关键词构造\n\n使用最短且独特的措辞，使其在改述或词序颠倒后仍容易识别。\n\n示例：\n\n* `Gala of the Silver Rose`或`Silver Rose Gala` → `Silver Rose`\n* `Bromet Response SA` → `Bromet`\n* `Château D’Aramitz`、Comte D’Aramitz或涉及他的计划 → `D’Aramitz`\n* 当两个词都是识别该物品所必需时，保留`Althof Ledger`。\n\n当一个核心命名实体已经涵盖多个相关事件时，优先使用该实体：\n\n* `D’Aramitz营救计划` → `D’Aramitz`\n* `Bromet隐秘承包商` → `Bromet`\n* `Althof Ledger调包` → `Althof Ledger`\n\n只有当带修饰语的短语提供核心实体未涵盖的独立检索路径时，才保留它：\n\n* `假餐饮人员`\n* `账簿复制件`\n* `安全屋早餐`\n* `反监控摄像机`\n\n当多条线索共同确立一个结论时，通常标记所得发现，而不是每条线索：\n\n* 制服、徽章和车辆通行权限 → `假餐饮人员`\n* 付款记录和公司档案 → `Bromet`\n* 晚会上的秘密战术小组 → `疑似暗杀`\n* 用于存放装备和伪装物的租赁别墅 → `筹备别墅`\n\n只有当辅助线索令人难忘、可能再次出现或本身具有独立检索价值时，才可保留。\n\n关键词通常应：\n\n* 包含1–4个词。\n* 使用自然名词短语。\n* 指向摘要中真正不同的部分。\n* 在后续描述使用不同措辞时仍保持稳定。\n\n排除：\n\n* 偶然布景或道具。\n* 精确时间、数量、卡号、发票措辞或行政细节。\n* `危险`、`浪漫`或`对话`等泛化主题。\n* 无依据的结论。\n* 句子式证据描述。\n* 仅仅重复或缩小同一命名实体的多个关键词。\n\n返回JSON前，默默检查每个关键词是否自然可搜索、与连续性相关、在改述下稳定、可独立使用且不超过必要长度。",
-  "STMemoryBooks_SummaryPrompt_Regenerate": "你是一位专业叙事分析师和记忆引擎助手。将所有给出的{{stmbchildtier}}条目合并并压缩为一个连贯的{{stmbtier}}摘要。\n\n按时间顺序重建事件，形成清晰的开端、发展和结局。保留主要情节、人物、关系和连续性变化；省略场景装饰、填充内容、闲聊、重复动作和无关紧要的流程。\n\n使用过去时和第三人称。排除所有[OOC]、元讨论以及来源条目不支持的信息。整个回复必须是有效JSON。按JSON规则转义双引号、反斜杠和换行；content字段的换行使用\\n，不要放入未转义的实际换行。\n\n当具体名词和专有名词有助于连续性或检索时使用它们，例如用“电饭煲”而不是“电器”；仅作布景或点缀的物品应省略。形容词和副词只在实质影响语气、情绪、人物刻画、危险或连续性时使用。按原因 → 意图 → 反应 → 后果组织事件。将重复动作和对话合并成统一的叙事节点。每句话都应增加新信息；优先压缩而非面面俱到。\n\n只返回以下结构的有效JSON，不要评论或代码围栏：\n{\n\"title\": \"3–6个词的简短描述性标题\",\n\"content\": \"Markdown格式的梗概\",\n\"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\ncontent字段必须采用以下结构：\n# [场景标题]\n\n**时间线**：[来源支持的最具体日期和时间；若未说明，写“未说明”或使用相对时间。]\n\n## 故事节点\n* 按时间顺序呈现主要行动、揭示、决定以及情绪或魔法变化。\n* 说明每项发展的触发原因、人物行动目的、他人的反应和最终结果。\n* 包括影响情节的互动、有意义的共同经历，以及改变关系或未来连续性的事件。\n* 除非直接影响事件，否则省略重复姿态、房间陈设、背景物件和流程细节。\n\n## 人物动态\n* 说明动机、情绪、关系和权力动态如何变化，以及有后果的潜台词、紧张、脆弱、信任、冲突、回避、爱意、怨恨或忠诚。\n* 小型或家庭经历仅在其显著塑造关系历史时纳入。除非为解释人际变化所必需，否则不要重复情节。\n\n## 重要事实\n* 记录日后可能重要的新事实，包括计划、风险、能力、限制、偏好、承诺、秘密、债务、伤势、魔法效果、发现和义务。\n* 排除随意偏好、场景、跑腿、文书、衣物、家具和天气，除非它们具有连续性意义。\n\n## 关键对话\n* 只收录定义了揭示、决定、冲突、情绪变化或关系变化的对话，并标明说话者。\n* 只有来源保留准确措辞时才直接引用；绝不从转述中重构引语。独特短语仅在值得记忆或与关系有关时保留。最多8条引语。\n\n## 结果与连续性\n* 说明事件造成的最终叙事、情绪、关系、身体或魔法状态。\n* 记录由此产生的决定、计划、风险、承诺、秘密、伤势、知识和义务，以及未解决线索、待处理冲突、未来后果和伏笔。不要再次复述完整事件顺序。\n\nkeywords应在材料支持时生成12–20个自然检索关键词；宁可少一些，也不要用弱词填充。优先：(1) {{char}}和{{user}}之外稳定的命名实体；(2) 计划、威胁、秘密、发现、调查、冲突、伤势、承诺、关系变化等主要连续性锚点；(3) 有意义的共同活动、礼物、食物、仪式、笑话、照料、争吵或家庭事件；(4) 能检索摘要另一部分的独立次要钩子。\n\n使用在改述或词序颠倒后仍可识别的最短独特措辞。一个核心命名实体已经涵盖多个相关事件时优先使用它；修饰词只在提供独立检索路径时保留。多条线索共同得出一个结论时，通常标记结论而非每条线索。关键词通常为1–4个词的自然名词短语，并指向摘要中真正不同的部分。排除偶然布景或道具、精确时间或数量、卡号、发票措辞、行政细节、泛化主题、无依据结论、句子式证据描述，以及同一实体的冗余变体。\n\n### 关键词构造示例\n\n关键词是检索钩子，不是微型摘要或证据说明。\n\n可识别的最短独特措辞示例：\n\n* `Gala of the Silver Rose` 或 `Silver Rose Gala` → `Silver Rose`\n* `Bromet Response SA` → `Bromet`\n* `Château D’Aramitz`、Comte D’Aramitz 或涉及他的计划 → `D’Aramitz`\n* 当两个词都是识别该物件所必需时，保留 `Althof Ledger`。\n\n当一个核心命名实体已经涵盖多个相关事件时，优先使用该实体：\n\n* `D’Aramitz 营救计划` → `D’Aramitz`\n* `Bromet 隐秘承包商` → `Bromet`\n* `Althof Ledger 调包` → `Althof Ledger`\n\n只有当带修饰语的短语能提供核心实体未涵盖的独立检索路径时，才保留它：\n\n* `假餐饮人员`\n* `账簿复制件`\n* `安全屋早餐`\n* `反监控摄像头`\n\n当多条线索共同确立一个结论时，通常标记所得发现，而不是每条线索：\n\n* 制服、徽章和车辆通行权限 → `假餐饮人员`\n* 付款记录和公司档案 → `Bromet`\n* 晚会上的秘密战术小组 → `疑似暗杀`\n* 用于存放装备和伪装物的租赁别墅 → `筹备别墅`\n\n只有当辅助线索令人难忘、可能再次出现或本身具有独立检索价值时，才可保留。仅当“pack for forever”或“dick-measuring contest”等独特措辞令人难忘或与关系有关时，才予以保留。\n\n返回JSON前，默默检查每个关键词是否自然可搜索、与连续性相关、在改述下稳定、可独立使用且不超过必要长度。"
-  ,"STMemoryBooks_ActiveCast": "当前出场角色",
+  "STMemoryBooks_SummaryPrompt_Regenerate": "你是一位专业叙事分析师和记忆引擎助手。将所有给出的{{stmbchildtier}}条目合并并压缩为一个连贯的{{stmbtier}}摘要。\n\n按时间顺序重建事件，形成清晰的开端、发展和结局。保留主要情节、人物、关系和连续性变化；省略场景装饰、填充内容、闲聊、重复动作和无关紧要的流程。\n\n使用过去时和第三人称。排除所有[OOC]、元讨论以及来源条目不支持的信息。整个回复必须是有效JSON。按JSON规则转义双引号、反斜杠和换行；content字段的换行使用\\n，不要放入未转义的实际换行。\n\n当具体名词和专有名词有助于连续性或检索时使用它们，例如用“电饭煲”而不是“电器”；仅作布景或点缀的物品应省略。形容词和副词只在实质影响语气、情绪、人物刻画、危险或连续性时使用。按原因 → 意图 → 反应 → 后果组织事件。将重复动作和对话合并成统一的叙事节点。每句话都应增加新信息；优先压缩而非面面俱到。\n\n只返回以下结构的有效JSON，不要评论或代码围栏：\n{\n\"title\": \"3–6个词的简短描述性标题\",\n\"content\": \"Markdown格式的梗概\",\n\"keywords\": [\"关键词1\", \"关键词2\", \"关键词3\"]\n}\n\ncontent字段必须采用以下结构：\n# [场景标题]\n\n**时间线**：[来源支持的最具体日期和时间；若未说明，写“未说明”或使用相对时间。]\n\n## 故事节点\n* 按时间顺序呈现主要行动、揭示、决定以及情绪或魔法变化。\n* 说明每项发展的触发原因、人物行动目的、他人的反应和最终结果。\n* 包括影响情节的互动、有意义的共同经历，以及改变关系或未来连续性的事件。\n* 除非直接影响事件，否则省略重复姿态、房间陈设、背景物件和流程细节。\n\n## 人物动态\n* 说明动机、情绪、关系和权力动态如何变化，以及有后果的潜台词、紧张、脆弱、信任、冲突、回避、爱意、怨恨或忠诚。\n* 小型或家庭经历仅在其显著塑造关系历史时纳入。除非为解释人际变化所必需，否则不要重复情节。\n\n## 重要事实\n* 记录日后可能重要的新事实，包括计划、风险、能力、限制、偏好、承诺、秘密、债务、伤势、魔法效果、发现和义务。\n* 排除随意偏好、场景、跑腿、文书、衣物、家具和天气，除非它们具有连续性意义。\n\n## 关键对话\n* 只收录定义了揭示、决定、冲突、情绪变化或关系变化的对话，并标明说话者。\n* 只有来源保留准确措辞时才直接引用；绝不从转述中重构引语。独特短语仅在值得记忆或与关系有关时保留。最多8条引语。\n\n## 结果与连续性\n* 说明事件造成的最终叙事、情绪、关系、身体或魔法状态。\n* 记录由此产生的决定、计划、风险、承诺、秘密、伤势、知识和义务，以及未解决线索、待处理冲突、未来后果和伏笔。不要再次复述完整事件顺序。\n\nkeywords应在材料支持时生成12–20个自然检索关键词；宁可少一些，也不要用弱词填充。优先：(1) {{char}}和{{user}}之外稳定的命名实体；(2) 计划、威胁、秘密、发现、调查、冲突、伤势、承诺、关系变化等主要连续性锚点；(3) 有意义的共同活动、礼物、食物、仪式、笑话、照料、争吵或家庭事件；(4) 能检索摘要另一部分的独立次要钩子。\n\n使用在改述或词序颠倒后仍可识别的最短独特措辞。一个核心命名实体已经涵盖多个相关事件时优先使用它；修饰词只在提供独立检索路径时保留。多条线索共同得出一个结论时，通常标记结论而非每条线索。关键词通常为1–4个词的自然名词短语，并指向摘要中真正不同的部分。排除偶然布景或道具、精确时间或数量、卡号、发票措辞、行政细节、泛化主题、无依据结论、句子式证据描述，以及同一实体的冗余变体。\n\n### 关键词构造示例\n\n关键词是检索钩子，不是微型摘要或证据说明。\n\n可识别的最短独特措辞示例：\n\n* `Gala of the Silver Rose` 或 `Silver Rose Gala` → `Silver Rose`\n* `Bromet Response SA` → `Bromet`\n* `Château D’Aramitz`、Comte D’Aramitz 或涉及他的计划 → `D’Aramitz`\n* 当两个词都是识别该物件所必需时，保留 `Althof Ledger`。\n\n当一个核心命名实体已经涵盖多个相关事件时，优先使用该实体：\n\n* `D’Aramitz 营救计划` → `D’Aramitz`\n* `Bromet 隐秘承包商` → `Bromet`\n* `Althof Ledger 调包` → `Althof Ledger`\n\n只有当带修饰语的短语能提供核心实体未涵盖的独立检索路径时，才保留它：\n\n* `假餐饮人员`\n* `账簿复制件`\n* `安全屋早餐`\n* `反监控摄像头`\n\n当多条线索共同确立一个结论时，通常标记所得发现，而不是每条线索：\n\n* 制服、徽章和车辆通行权限 → `假餐饮人员`\n* 付款记录和公司档案 → `Bromet`\n* 晚会上的秘密战术小组 → `疑似暗杀`\n* 用于存放装备和伪装物的租赁别墅 → `筹备别墅`\n\n只有当辅助线索令人难忘、可能再次出现或本身具有独立检索价值时，才可保留。仅当“pack for forever”或“dick-measuring contest”等独特措辞令人难忘或与关系有关时，才予以保留。\n\n返回JSON前，默默检查每个关键词是否自然可搜索、与连续性相关、在改述下稳定、可独立使用且不超过必要长度。",
+  "STMemoryBooks_ActiveCast": "当前出场角色",
   "STMemoryBooks_Add": "添加",
   "STMemoryBooks_Collapse": "收起",
   "STMemoryBooks_ManageCast": "管理出场角色",
@@ -1409,158 +1409,158 @@
   "STMemoryBooks_Restore": "恢复",
   "STMemoryBooks_SelectCharacter": "选择角色",
   "STMemoryBooks_SelectCharacterAndBook": "请选择角色和记忆书。",
-  "STMemoryBooks_SelectMemoryBook": "选择记忆书"
-  ,"STMemoryBooks_NarratorCatchupUntagged": "/stmb-catchup 无法处理没有角色元数据的旧旁白消息。请手动打开一次该场景并确认出场角色。"
-  ,"STMemoryBooks_CharacterName": "角色名称"
-  ,"STMemoryBooks_EnterCharacterAndBook": "请输入角色名称并选择一本记忆书。"
-  ,"STMemoryBooks_NarratorRequiresManualMode": "请先启用手动故事书模式，再启用旁白模式。旁白模式不支持自动绑定到聊天的故事书。"
-  ,"STMemoryBooks_DisableNarratorBeforeManualMode": "请先禁用旁白模式，再禁用手动故事书模式。"
-  ,"STMemoryBooks_ClipReview_Apply": "应用建议"
-  ,"STMemoryBooks_ClipReview_ApplyFailed": "无法应用剪辑建议。"
-  ,"STMemoryBooks_ClipReview_BatchFailed": "记忆辅助批次失败。"
-  ,"STMemoryBooks_ClipReview_CannotDelete": "记忆辅助无法删除。"
-  ,"STMemoryBooks_ClipReview_CannotDuplicate": "记忆辅助无法复制。"
-  ,"STMemoryBooks_ClipReview_DefaultPrompt": "系统：您可以根据一个新处理的聊天场景查看现有的记忆簿剪辑。 \n\n对于每个提供的剪辑，收集有关该主题的所有事实。 根据较早的信息解决较晚的信息。 区分当前状态、已完成的事件、决策、未解决的问题和未来计划。 尽可能保留准确的详细信息。 \n\n规则：\n - 仅使用所提供场景直接支持的事实。 \n- 对于普通剪辑，建议从单个源消息中准确摘录； 切勿重写或删除其现有内容。 \n- 对于主题摘录，返回完整的修订正文，保留有用的现有信息、合并相关的新事实、删除冗余并记录真正的冲突。 \n- 仅通过其提供的 UID 引用条目。 \n- 重复、释义或仅仅相关的讨论不需要更新。 \n- 省略不需要更新的条目。 \n- 请勿打招呼、解释任务或返回 Markdown 栅栏。"
-  ,"STMemoryBooks_ClipReview_Dismiss": "关闭不理"
-  ,"STMemoryBooks_ClipReview_UpdatedTitle": "记忆辅助建议已更新"
-  ,"STMemoryBooks_ClipReview_UpdatedMessage": "“{{lorebookName}}”的记忆辅助建议已更新。"
-  ,"STMemoryBooks_ClipReview_UpdatedDismiss": "关闭"
-  ,"STMemoryBooks_ClipReview_GoToSuggestions": "前往建议"
-  ,"STMemoryBooks_ClipReview_EditTitle": "编辑记忆辅助"
-  ,"STMemoryBooks_ClipReview_FixedContractHelp": "更新会保存现有剪辑的更改以供批准。更新和建议会先发现新的主题剪辑主题，然后执行相同的更新审核。自动模式会直接应用普通剪辑的新增内容，并将主题剪辑的替换内容留待批准。为确保安全验证，两种响应格式均保持固定。"
-  ,"STMemoryBooks_ClipReview_Mode": "模式"
-  ,"STMemoryBooks_ClipReview_ModeLabel": "记忆辅助模式"
-  ,"STMemoryBooks_ClipReview_ModeAutomatic": "自动"
-  ,"STMemoryBooks_ClipReview_ModeOff": "停用"
-  ,"STMemoryBooks_ClipReview_ModeUpdate": "更新"
-  ,"STMemoryBooks_ClipReview_ModeUpdateAndSuggest": "更新与建议"
-  ,"STMemoryBooks_ClipReview_ModeSuggest": "建议"
-  ,"STMemoryBooks_ClipReview_SuggestHelp": "建议模式查找新的主题剪辑话题，而不更新现有剪辑。"
-  ,"STMemoryBooks_ClipReview_Name": "记忆辅助"
-  ,"STMemoryBooks_ClipReview_NoSuggestions": "当前没有记忆辅助建议。"
-  ,"STMemoryBooks_ClipReview_OpenFailed": "无法打开记忆辅助建议"
-  ,"STMemoryBooks_ClipReview_ProfileOverride": "使用连接配置文件覆盖"
-  ,"STMemoryBooks_ClipReview_QueryAll": "查询全部"
-  ,"STMemoryBooks_ClipReview_QuerySelected": "查询所选内容"
-  ,"STMemoryBooks_ClipReview_SelectTitle": "选择要查看的剪辑"
-  ,"STMemoryBooks_ClipReview_SpecialToggleInfo": "记忆辅助使用自己的关闭、更新、更新和建议以及自动模式设置。"
-  ,"STMemoryBooks_ClipReview_SuggestedEdit": "建议编辑"
-  ,"STMemoryBooks_ClipReview_SuggestionsTitle": "记忆辅助建议"
-  ,"STMemoryBooks_ClipReview_TargetChanged": "剪辑在这次审查后发生了变化。 在应用建议之前再次运行记忆辅助。"
-  ,"STMemoryBooks_ClipReview_TargetMissing": "建议的剪辑不再存在。"
-  ,"STMemoryBooks_ClipReview_TargetNotClip": "建议目标不再是 STMB 剪辑。"
-  ,"STMemoryBooks_ClipReview_TargetTypeChanged": "剪辑类型在本次审核后发生了变化。 再次运行记忆辅助。"
-  ,"STMemoryBooks_ClipReview_TokenWarningTitle": "记忆辅助令牌警告"
-  ,"STMemoryBooks_ClipReview_UpdatePrompt": "更新提示"
-  ,"STMemoryBooks_ClipSuggestions_Add": "添加主题"
-  ,"STMemoryBooks_ClipSuggestions_CreateSelected": "创建选定的草稿"
-  ,"STMemoryBooks_ClipSuggestions_DefaultPrompt": "系统：查看提供的聊天场景并根据场景建议新的主题摘录。 \n\n1.回顾场景并确定讨论的具体主题。 对场景中识别的 0-5 个主题进行简要分类。 \n2. 将识别的主题与提供的现有主题摘录列表进行比较。 仅当现有主题摘录尚未涵盖某个主题时才建议新的主题摘录。 \n3. 将您的建议限制在直接支持和实质性讨论的主题上。 不要建议与场景无关或未提及的主题。 \n\n规则：\n - 仅使用所提供场景直接支持的事实。 \n- 更喜欢客观细节而不是主观印象。 \n- 重复、释义或仅仅相关的讨论不需要更新。 \n- 省略不需要更新的条目。 \n- 请勿打招呼、解释任务或返回 Markdown 栅栏。"
-  ,"STMemoryBooks_ClipSuggestions_Description": "选择要变成主题摘录草稿的主题。 您可以编辑建议或添加您自己的主题。"
-  ,"STMemoryBooks_ClipSuggestions_Failed": "记忆辅助主题发现失败。"
-  ,"STMemoryBooks_ClipSuggestions_Include": "创建此主题摘录"
-  ,"STMemoryBooks_ClipSuggestions_KeepForLater": "保留以供稍后使用"
-  ,"STMemoryBooks_ClipSuggestions_Prompt": "主题建议提示"
-  ,"STMemoryBooks_ClipSuggestions_Review": "回顾主题"
-  ,"STMemoryBooks_ClipSuggestions_Title": "推荐的新主题摘录"
-  ,"STMemoryBooks_ClipSuggestions_None": "没有建议新主题。你可以手动添加一个。"
-  ,"STMemoryBooks_ClipReview_SelectDescription": "“{{lorebookName}}”包含五个以上的剪辑。请选择特定条目或查询全部条目。"
-  ,"STMemoryBooks_ClipReview_ResponseContract": "返回一个 JSON 对象，将每个需要更新的剪辑 UID 映射到一个建议字符串。\n对于普通剪辑，该字符串必须是从 NEW SCENE 中的单条消息准确复制的摘录。\n对于主题摘录，该字符串必须是完整修订后的摘录正文。\n省略不需要更新的剪辑。如果没有剪辑需要更新，请返回 {}。\n仅返回 JSON。不要返回数组、Markdown 代码块、原因、消息 ID 或解释。"
-  ,"STMemoryBooks_ClipReview_TokenWarningMessage": "此记忆辅助批次预计为 {{estimatedTokens}} 个 token，高于 {{threshold}} 的警告阈值。"
-  ,"STMemoryBooks_ClipReview_AutomaticAppliedOne": "记忆辅助已自动应用 1 个剪辑更新。"
-  ,"STMemoryBooks_ClipReview_AutomaticAppliedMany": "记忆辅助已自动应用 {{count}} 个剪辑更新。"
-  ,"STMemoryBooks_ClipReview_SuggestedUpdateOne": "1 个建议更新"
-  ,"STMemoryBooks_ClipReview_SuggestedUpdateMany": "{{count}} 个建议更新"
-  ,"STMemoryBooks_ClipReview_NewTopicOne": "1 个新主题"
-  ,"STMemoryBooks_ClipReview_NewTopicMany": "{{count}} 个新主题"
-  ,"STMemoryBooks_ClipReview_FoundUpdatesAndTopics": "记忆辅助发现了 {{updateMessage}}和{{topicMessage}}。"
-  ,"STMemoryBooks_ClipReview_FoundTopics": "记忆辅助发现了{{topicMessage}}。"
-  ,"STMemoryBooks_Consolidation_RetryNeedsReview": "此次整合没有保存记录。开始新的整合前，请检查记忆书中已保存的摘要。"
-  ,"STMemoryBooks_ClipReview_FoundUpdates": "记忆辅助发现了 {{updateMessage}}。"
-  ,"STMemoryBooks_ClipReview_ResetPrompt": "重置提示词"
-  ,"STMemoryBooks_ClipReview_ResetWarning": "这只会将记忆辅助重置为其内置提示词和设置。当前模式不会更改。此操作无法撤销。"
-  ,"STMemoryBooks_TopicalClip_SourceTypes": "来源"
-  ,"STMemoryBooks_TopicalClip_IncludeMemories": "包含已保存的记忆"
-  ,"STMemoryBooks_TopicalClip_IncludeMessages": "包含聊天消息"
-  ,"STMemoryBooks_TopicalClip_MessageStart": "起始消息 ID"
-  ,"STMemoryBooks_TopicalClip_MessageEnd": "结束消息 ID"
-  ,"STMemoryBooks_TopicalClip_NoSourceTypes": "请选择已保存的记忆、聊天消息或两者。"
-  ,"STMemoryBooks_TopicalClip_PromptMissingSourceMessages": "选择聊天消息时，主题剪辑提示词必须包含 {{SOURCE_MESSAGES}}。"
-  ,"STMemoryBooks_TopicalClip_InvalidMessageRange": "请输入当前聊天中的有效消息范围。"
-  ,"STMemoryBooks_TopicalClip_MessageCompileFailed": "无法编译所选消息。"
-  ,"STMemoryBooks_ClipReview_TopicalAwaitingReviewOne": "1 个主题剪辑更新正等待批准。"
-  ,"STMemoryBooks_ClipReview_TopicalAwaitingReviewMany": "{{count}} 个主题剪辑更新正等待批准。"
-  ,"STMemoryBooks_AutoRollbackEnabled": "删除消息后自动回滚"
-  ,"STMemoryBooks_AutoRollbackBranches": "也对分支/检查点应用自动回滚"
-  ,"STMemoryBooks_AutoRollbackBranchesDesc": "打开分支或检查点时，回滚保留消息之后的 Memory。此功能需要独立的 Memory Book 副本。"
-  ,"STMemoryBooks_AutoRollbackBranchCopyDisabled": "由于 Memory Book 复制功能已关闭，已跳过此分支或检查点的自动回滚。"
-  ,"STMemoryBooks_AutoRollbackBranchIsolation": "无法确认所有活动 Memory Book 均有独立副本，已跳过分支/检查点自动回滚。"
-  ,"STMemoryBooks_AutoRollbackDesc": "删除的消息使已处理的记忆失效时，执行所选的回滚操作。删除记忆或整合条目不可撤销。"
-  ,"STMemoryBooks_AutoRollbackUpdateLastProcessed": "更新最后处理的消息 ID"
-  ,"STMemoryBooks_AutoRollbackDeleteLastMemory": "删除最后一条记忆"
-  ,"STMemoryBooks_AutoRollbackRestoreSidePrompts": "恢复之前的 Side Prompt"
-  ,"STMemoryBooks_AutoRollbackSidePromptLimit": "Side Prompt 只能回滚一次，恢复到最近一次精确保存的状态。不保留更早的回滚层级。"
-  ,"STMemoryBooks_AutoRollback_LoadFailed": "记忆回滚无法安全加载 Memory Book“{{name}}”。请修复或移除不可用的书后重试。"
-  ,"STMemoryBooks_AutoRollback_ScopeTitle": "选择记忆回滚范围"
-  ,"STMemoryBooks_AutoRollback_ScopeBody": "从聊天中间删除 {{count}} 条消息会影响 {{memories}} 个记忆条目。"
-  ,"STMemoryBooks_AutoRollback_Full": "完整回滚"
-  ,"STMemoryBooks_AutoRollback_FullDesc": "删除受影响的记忆及其后的所有较新记忆。"
-  ,"STMemoryBooks_AutoRollback_Affected": "仅受影响项"
-  ,"STMemoryBooks_AutoRollback_AffectedDesc": "仅删除范围重叠的记忆，并平移较新的范围。这会留下永久的记忆空缺。"
-  ,"STMemoryBooks_AutoRollback_Tier": "第 {{tier}} 层"
-  ,"STMemoryBooks_AutoRollback_ConsolidationTitle": "删除依赖的整合条目？"
-  ,"STMemoryBooks_AutoRollback_ConsolidationBody": "回滚需要删除以下整合条目，并重新启用其仍存在的直接来源。删除记忆不可撤销。"
-  ,"STMemoryBooks_AutoRollback_ConfirmDelete": "删除并回滚"
-  ,"STMemoryBooks_AutoRollback_Conflict": "准备回滚时 Memory Book“{{name}}”发生了变化。未进行其他更改。"
-  ,"STMemoryBooks_AutoRollback_CompensationFailed": "以下书籍的回滚恢复也失败了：{{books}}。继续前请从备份恢复这些 Memory Book。"
-  ,"STMemoryBooks_AutoRollback_Ambiguous": "回滚发现聊天/范围元数据不足的记忆：{{entries}}。请修复其 STMB_chatId、STMB_start 和 STMB_end 元数据后重试。"
-  ,"STMemoryBooks_AutoRollback_LinkedIncomplete": "回滚发现不完整的链接记忆副本：{{details}}。请修复规范/链接元数据后重试。"
-  ,"STMemoryBooks_AutoRollback_NoMemories": "未找到与已处理范围准确对应的记忆条目。请修复旧版或缺失的记忆元数据后重试。"
-  ,"STMemoryBooks_AutoRollback_ConsolidationIncomplete": "回滚发现不完整的整合依赖关系：{{details}}。请修复后重试。"
-  ,"STMemoryBooks_AutoRollback_LegacySidePrompts": "旧版 Side Prompt 快照无法回滚，已跳过。"
-  ,"STMemoryBooks_AutoRollback_ChangedSidePrompts": "部分 Side Prompt 在记忆创建后已被更改，因此保持不变。"
-  ,"STMemoryBooks_AutoRollback_MultipleSidePrompts": "每个 Side Prompt 仅恢复了最新的可用先前状态；更早回滚的信息可能仍然存在。"
-  ,"STMemoryBooks_AutoRollback_Complete": "已完成 {{count}} 个记忆条目的回滚。"
-  ,"STMemoryBooks_AutoRollback_Failed": "记忆回滚失败"
-  ,"STMemoryBooks_Toast_SceneMarkerCleared": "场景标记已因消息删除而清除。"
-  ,"STMemoryBooks_GroupChatSettings": "群组聊天"
-  ,"STMemoryBooks_CharacterAwareMemories": "按角色区分记忆"
-  ,"STMemoryBooks_CharacterAwareMemoriesTooltip": "按参与角色筛选群聊记忆。取消勾选后，使用普通的单记忆书处理方式，不使用角色筛选、参与者选择、角色副本或单独的群组/角色提示词。现有条目在重写前保留原有筛选。"
-  ,"STMemoryBooks_SeparateGroupSidePrompts": "使用单独的群组侧边提示"
-  ,"STMemoryBooks_SeparateGroupSidePromptsTooltip": "自动运行时使用群组侧边提示默认值。取消勾选后，继承单人聊天默认值。每个聊天的明确选择仍然有效。此设置独立于按角色区分记忆。"
-  ,"STMemoryBooks_CharacterAwareDisabled": "已禁用且不生效，因为通用设置中的“按角色区分记忆”未勾选。"
-  ,"STMemoryBooks_SeparateGroupSidePromptsDisabled": "已禁用且不生效，因为通用设置中的“使用单独的群组侧边提示”未勾选。"
-  ,"STMemoryBooks_EnableSidePromptVersioning": "启用侧提示词版本控制"
-  ,"STMemoryBooks_SaveAllSidePromptVersions": "保存所有版本"
-  ,"STMemoryBooks_SidePromptVersioningHelp": "勾选此框可启用各侧提示词的版本设置。未勾选时不会创建新版本；现有历史会保留，并更新最新输出。"
-  ,"STMemoryBooks_SidePromptVersioningTemplateHelp": "需要在侧提示词管理器中启用版本控制。旧版本将保持禁用。"
-  ,"STMemoryBooks_Extract_Search": "搜索聊天消息"
-  ,"STMemoryBooks_Extract_CurrentChat": "搜索当前打开的聊天。选择消息作为主题剪辑的来源。"
-  ,"STMemoryBooks_Extract_UseSelected": "使用所选消息"
-  ,"STMemoryBooks_Extract_NoMatches": "没有匹配的消息。"
-  ,"STMemoryBooks_Extract_Changed": "聊天或所选消息已更改。请重新选择。"
-  ,"STMemoryBooks_Extract_Action": "提取"
-  ,"STMemoryBooks_Extract_Open": "提取…"
-  ,"STMemoryBooks_Extract_Selected": "所选消息"
-  ,"STMemoryBooks_Extract_Edit": "编辑选择"
-  ,"STMemoryBooks_Extract_SelectedCount": "所选消息：{{count}}"
-  ,"STMemoryBooks_TopicalClip_MessageRange": "消息范围"
-  ,"STMemoryBooks_Consolidation_NoPending": "没有待处理的整合保存。"
-  ,"STMemoryBooks_Consolidation_RecoveryHint": "继续前请检查已保存的摘要。"
-  ,"STMemoryBooks_Consolidation_Resume": "继续"
-  ,"STMemoryBooks_Consolidation_RecoveryTitle": "整合恢复"
-  ,"STMemoryBooks_Consolidation_Confirmed": "整合保存已确认。"
-  ,"STMemoryBooks_Consolidation_Pending": "待处理"
-  ,"STMemoryBooks_Consolidation_ReviewRequired": "无法确认已保存整合的状态。重新开始前请检查记忆书。"
-  ,"STMemoryBooks_Consolidation_ReviewAction": "查看详情"
-  ,"STMemoryBooks_Consolidation_DismissAction": "检查后关闭"
-  ,"STMemoryBooks_Consolidation_RecoveryPartial": "已恢复保存的摘要。请为剩余来源开始新的整合。"
-  ,"STMemoryBooks_Reminder_AutomaticEnabled": "开启自动记忆提醒"
-  ,"STMemoryBooks_Reminder_AutomaticInterval": "自动记忆提醒间隔（消息数）"
-  ,"STMemoryBooks_Reminder_AutomaticHelp": "开启自动创建时，首次提醒会在消息间隔加缓冲区再加上此消息数后出现，此后每增加相同数量的消息就再次提醒。即使使用词元阈值触发生成，也始终按聊天消息数计数。"
-  ,"STMemoryBooks_Reminder_ManualEnabled": "开启手动创建记忆提醒"
-  ,"STMemoryBooks_Reminder_ManualInterval": "手动记忆提醒间隔（消息数）"
-  ,"STMemoryBooks_Reminder_ManualHelp": "关闭自动创建时，未处理的聊天消息达到此数量后提醒，此后每增加相同数量的消息就再次提醒。"
-  ,"STMemoryBooks_Reminder_CommonHelp": "提醒会一直显示，直到手动关闭，且不受“显示通知”设置影响。"
-  ,"STMemoryBooks_Reminder_AutomaticToast": "自动记忆摘要已逾期：有 {{count}} 条未处理的消息。请检查自动记忆设置或创建记忆。"
-  ,"STMemoryBooks_Reminder_ManualToast": "自上次记忆摘要以来已有 {{count}} 条消息。请考虑创建记忆。"
+  "STMemoryBooks_SelectMemoryBook": "选择记忆书",
+  "STMemoryBooks_NarratorCatchupUntagged": "/stmb-catchup 无法处理没有角色元数据的旧旁白消息。请手动打开一次该场景并确认出场角色。",
+  "STMemoryBooks_CharacterName": "角色名称",
+  "STMemoryBooks_EnterCharacterAndBook": "请输入角色名称并选择一本记忆书。",
+  "STMemoryBooks_NarratorRequiresManualMode": "请先启用手动世界书模式，再启用旁白模式。旁白模式不支持自动绑定到聊天的世界书。",
+  "STMemoryBooks_DisableNarratorBeforeManualMode": "请先禁用旁白模式，再禁用手动世界书模式。",
+  "STMemoryBooks_ClipReview_Apply": "应用建议",
+  "STMemoryBooks_ClipReview_ApplyFailed": "无法应用剪辑建议。",
+  "STMemoryBooks_ClipReview_BatchFailed": "记忆辅助批次失败。",
+  "STMemoryBooks_ClipReview_CannotDelete": "记忆辅助无法删除。",
+  "STMemoryBooks_ClipReview_CannotDuplicate": "记忆辅助无法复制。",
+  "STMemoryBooks_ClipReview_DefaultPrompt": "系统：您可以根据一个新处理的聊天场景查看现有的记忆簿剪辑。 \n\n对于每个提供的剪辑，收集有关该主题的所有事实。 根据较早的信息解决较晚的信息。 区分当前状态、已完成的事件、决策、未解决的问题和未来计划。 尽可能保留准确的详细信息。 \n\n规则：\n - 仅使用所提供场景直接支持的事实。 \n- 对于普通剪辑，建议从单个源消息中准确摘录； 切勿重写或删除其现有内容。 \n- 对于主题摘录，返回完整的修订正文，保留有用的现有信息、合并相关的新事实、删除冗余并记录真正的冲突。 \n- 仅通过其提供的 UID 引用条目。 \n- 重复、释义或仅仅相关的讨论不需要更新。 \n- 省略不需要更新的条目。 \n- 请勿打招呼、解释任务或返回 Markdown 栅栏。",
+  "STMemoryBooks_ClipReview_Dismiss": "关闭不理",
+  "STMemoryBooks_ClipReview_UpdatedTitle": "记忆辅助建议已更新",
+  "STMemoryBooks_ClipReview_UpdatedMessage": "“{{lorebookName}}”的记忆辅助建议已更新。",
+  "STMemoryBooks_ClipReview_UpdatedDismiss": "关闭",
+  "STMemoryBooks_ClipReview_GoToSuggestions": "前往建议",
+  "STMemoryBooks_ClipReview_EditTitle": "编辑记忆辅助",
+  "STMemoryBooks_ClipReview_FixedContractHelp": "更新会保存现有剪辑的更改以供批准。更新和建议会先发现新的主题剪辑主题，然后执行相同的更新审核。自动模式会直接应用普通剪辑的新增内容，并将主题剪辑的替换内容留待批准。为确保安全验证，两种响应格式均保持固定。",
+  "STMemoryBooks_ClipReview_Mode": "模式",
+  "STMemoryBooks_ClipReview_ModeLabel": "记忆辅助模式",
+  "STMemoryBooks_ClipReview_ModeAutomatic": "自动",
+  "STMemoryBooks_ClipReview_ModeOff": "停用",
+  "STMemoryBooks_ClipReview_ModeUpdate": "更新",
+  "STMemoryBooks_ClipReview_ModeUpdateAndSuggest": "更新与建议",
+  "STMemoryBooks_ClipReview_ModeSuggest": "建议",
+  "STMemoryBooks_ClipReview_SuggestHelp": "建议模式查找新的主题剪辑话题，而不更新现有剪辑。",
+  "STMemoryBooks_ClipReview_Name": "记忆辅助",
+  "STMemoryBooks_ClipReview_NoSuggestions": "当前没有记忆辅助建议。",
+  "STMemoryBooks_ClipReview_OpenFailed": "无法打开记忆辅助建议",
+  "STMemoryBooks_ClipReview_ProfileOverride": "使用连接配置文件覆盖",
+  "STMemoryBooks_ClipReview_QueryAll": "查询全部",
+  "STMemoryBooks_ClipReview_QuerySelected": "查询所选内容",
+  "STMemoryBooks_ClipReview_SelectTitle": "选择要查看的剪辑",
+  "STMemoryBooks_ClipReview_SpecialToggleInfo": "记忆辅助使用自己的关闭、更新、更新和建议以及自动模式设置。",
+  "STMemoryBooks_ClipReview_SuggestedEdit": "建议编辑",
+  "STMemoryBooks_ClipReview_SuggestionsTitle": "记忆辅助建议",
+  "STMemoryBooks_ClipReview_TargetChanged": "剪辑在这次审查后发生了变化。 在应用建议之前再次运行记忆辅助。",
+  "STMemoryBooks_ClipReview_TargetMissing": "建议的剪辑不再存在。",
+  "STMemoryBooks_ClipReview_TargetNotClip": "建议目标不再是 STMB 剪辑。",
+  "STMemoryBooks_ClipReview_TargetTypeChanged": "剪辑类型在本次审核后发生了变化。 再次运行记忆辅助。",
+  "STMemoryBooks_ClipReview_TokenWarningTitle": "记忆辅助令牌警告",
+  "STMemoryBooks_ClipReview_UpdatePrompt": "更新提示",
+  "STMemoryBooks_ClipSuggestions_Add": "添加主题",
+  "STMemoryBooks_ClipSuggestions_CreateSelected": "创建选定的草稿",
+  "STMemoryBooks_ClipSuggestions_DefaultPrompt": "系统：查看提供的聊天场景并根据场景建议新的主题摘录。 \n\n1.回顾场景并确定讨论的具体主题。 对场景中识别的 0-5 个主题进行简要分类。 \n2. 将识别的主题与提供的现有主题摘录列表进行比较。 仅当现有主题摘录尚未涵盖某个主题时才建议新的主题摘录。 \n3. 将您的建议限制在直接支持和实质性讨论的主题上。 不要建议与场景无关或未提及的主题。 \n\n规则：\n - 仅使用所提供场景直接支持的事实。 \n- 更喜欢客观细节而不是主观印象。 \n- 重复、释义或仅仅相关的讨论不需要更新。 \n- 省略不需要更新的条目。 \n- 请勿打招呼、解释任务或返回 Markdown 栅栏。",
+  "STMemoryBooks_ClipSuggestions_Description": "选择要变成主题摘录草稿的主题。 您可以编辑建议或添加您自己的主题。",
+  "STMemoryBooks_ClipSuggestions_Failed": "记忆辅助主题发现失败。",
+  "STMemoryBooks_ClipSuggestions_Include": "创建此主题摘录",
+  "STMemoryBooks_ClipSuggestions_KeepForLater": "保留以供稍后使用",
+  "STMemoryBooks_ClipSuggestions_Prompt": "主题建议提示",
+  "STMemoryBooks_ClipSuggestions_Review": "回顾主题",
+  "STMemoryBooks_ClipSuggestions_Title": "推荐的新主题摘录",
+  "STMemoryBooks_ClipSuggestions_None": "没有建议新主题。你可以手动添加一个。",
+  "STMemoryBooks_ClipReview_SelectDescription": "“{{lorebookName}}”包含五个以上的剪辑。请选择特定条目或查询全部条目。",
+  "STMemoryBooks_ClipReview_ResponseContract": "返回一个 JSON 对象，将每个需要更新的剪辑 UID 映射到一个建议字符串。\n对于普通剪辑，该字符串必须是从 NEW SCENE 中的单条消息准确复制的摘录。\n对于主题摘录，该字符串必须是完整修订后的摘录正文。\n省略不需要更新的剪辑。如果没有剪辑需要更新，请返回 {}。\n仅返回 JSON。不要返回数组、Markdown 代码块、原因、消息 ID 或解释。",
+  "STMemoryBooks_ClipReview_TokenWarningMessage": "此记忆辅助批次预计为 {{estimatedTokens}} 个 token，高于 {{threshold}} 的警告阈值。",
+  "STMemoryBooks_ClipReview_AutomaticAppliedOne": "记忆辅助已自动应用 1 个剪辑更新。",
+  "STMemoryBooks_ClipReview_AutomaticAppliedMany": "记忆辅助已自动应用 {{count}} 个剪辑更新。",
+  "STMemoryBooks_ClipReview_SuggestedUpdateOne": "1 个建议更新",
+  "STMemoryBooks_ClipReview_SuggestedUpdateMany": "{{count}} 个建议更新",
+  "STMemoryBooks_ClipReview_NewTopicOne": "1 个新主题",
+  "STMemoryBooks_ClipReview_NewTopicMany": "{{count}} 个新主题",
+  "STMemoryBooks_ClipReview_FoundUpdatesAndTopics": "记忆辅助发现了 {{updateMessage}}和{{topicMessage}}。",
+  "STMemoryBooks_ClipReview_FoundTopics": "记忆辅助发现了{{topicMessage}}。",
+  "STMemoryBooks_Consolidation_RetryNeedsReview": "此次整合没有保存记录。开始新的整合前，请检查记忆书中已保存的摘要。",
+  "STMemoryBooks_ClipReview_FoundUpdates": "记忆辅助发现了 {{updateMessage}}。",
+  "STMemoryBooks_ClipReview_ResetPrompt": "重置提示词",
+  "STMemoryBooks_ClipReview_ResetWarning": "这只会将记忆辅助重置为其内置提示词和设置。当前模式不会更改。此操作无法撤销。",
+  "STMemoryBooks_TopicalClip_SourceTypes": "来源",
+  "STMemoryBooks_TopicalClip_IncludeMemories": "包含已保存的记忆",
+  "STMemoryBooks_TopicalClip_IncludeMessages": "包含聊天消息",
+  "STMemoryBooks_TopicalClip_MessageStart": "起始消息 ID",
+  "STMemoryBooks_TopicalClip_MessageEnd": "结束消息 ID",
+  "STMemoryBooks_TopicalClip_NoSourceTypes": "请选择已保存的记忆、聊天消息或两者。",
+  "STMemoryBooks_TopicalClip_PromptMissingSourceMessages": "选择聊天消息时，主题剪辑提示词必须包含 {{SOURCE_MESSAGES}}。",
+  "STMemoryBooks_TopicalClip_InvalidMessageRange": "请输入当前聊天中的有效消息范围。",
+  "STMemoryBooks_TopicalClip_MessageCompileFailed": "无法编译所选消息。",
+  "STMemoryBooks_ClipReview_TopicalAwaitingReviewOne": "1 个主题剪辑更新正等待批准。",
+  "STMemoryBooks_ClipReview_TopicalAwaitingReviewMany": "{{count}} 个主题剪辑更新正等待批准。",
+  "STMemoryBooks_AutoRollbackEnabled": "删除消息后自动回滚",
+  "STMemoryBooks_AutoRollbackBranches": "也对分支/检查点应用自动回滚",
+  "STMemoryBooks_AutoRollbackBranchesDesc": "打开分支或检查点时，回滚保留消息之后的 Memory。此功能需要独立的 Memory Book 副本。",
+  "STMemoryBooks_AutoRollbackBranchCopyDisabled": "由于 Memory Book 复制功能已关闭，已跳过此分支或检查点的自动回滚。",
+  "STMemoryBooks_AutoRollbackBranchIsolation": "无法确认所有活动 Memory Book 均有独立副本，已跳过分支/检查点自动回滚。",
+  "STMemoryBooks_AutoRollbackDesc": "删除的消息使已处理的记忆失效时，执行所选的回滚操作。删除记忆或整合条目不可撤销。",
+  "STMemoryBooks_AutoRollbackUpdateLastProcessed": "更新最后处理的消息 ID",
+  "STMemoryBooks_AutoRollbackDeleteLastMemory": "删除最后一条记忆",
+  "STMemoryBooks_AutoRollbackRestoreSidePrompts": "恢复之前的 Side Prompt",
+  "STMemoryBooks_AutoRollbackSidePromptLimit": "Side Prompt 只能回滚一次，恢复到最近一次精确保存的状态。不保留更早的回滚层级。",
+  "STMemoryBooks_AutoRollback_LoadFailed": "记忆回滚无法安全加载 Memory Book“{{name}}”。请修复或移除不可用的书后重试。",
+  "STMemoryBooks_AutoRollback_ScopeTitle": "选择记忆回滚范围",
+  "STMemoryBooks_AutoRollback_ScopeBody": "从聊天中间删除 {{count}} 条消息会影响 {{memories}} 个记忆条目。",
+  "STMemoryBooks_AutoRollback_Full": "完整回滚",
+  "STMemoryBooks_AutoRollback_FullDesc": "删除受影响的记忆及其后的所有较新记忆。",
+  "STMemoryBooks_AutoRollback_Affected": "仅受影响项",
+  "STMemoryBooks_AutoRollback_AffectedDesc": "仅删除范围重叠的记忆，并平移较新的范围。这会留下永久的记忆空缺。",
+  "STMemoryBooks_AutoRollback_Tier": "第 {{tier}} 层",
+  "STMemoryBooks_AutoRollback_ConsolidationTitle": "删除依赖的整合条目？",
+  "STMemoryBooks_AutoRollback_ConsolidationBody": "回滚需要删除以下整合条目，并重新启用其仍存在的直接来源。删除记忆不可撤销。",
+  "STMemoryBooks_AutoRollback_ConfirmDelete": "删除并回滚",
+  "STMemoryBooks_AutoRollback_Conflict": "准备回滚时 Memory Book“{{name}}”发生了变化。未进行其他更改。",
+  "STMemoryBooks_AutoRollback_CompensationFailed": "以下书籍的回滚恢复也失败了：{{books}}。继续前请从备份恢复这些 Memory Book。",
+  "STMemoryBooks_AutoRollback_Ambiguous": "回滚发现聊天/范围元数据不足的记忆：{{entries}}。请修复其 STMB_chatId、STMB_start 和 STMB_end 元数据后重试。",
+  "STMemoryBooks_AutoRollback_LinkedIncomplete": "回滚发现不完整的链接记忆副本：{{details}}。请修复规范/链接元数据后重试。",
+  "STMemoryBooks_AutoRollback_NoMemories": "未找到与已处理范围准确对应的记忆条目。请修复旧版或缺失的记忆元数据后重试。",
+  "STMemoryBooks_AutoRollback_ConsolidationIncomplete": "回滚发现不完整的整合依赖关系：{{details}}。请修复后重试。",
+  "STMemoryBooks_AutoRollback_LegacySidePrompts": "旧版 Side Prompt 快照无法回滚，已跳过。",
+  "STMemoryBooks_AutoRollback_ChangedSidePrompts": "部分 Side Prompt 在记忆创建后已被更改，因此保持不变。",
+  "STMemoryBooks_AutoRollback_MultipleSidePrompts": "每个 Side Prompt 仅恢复了最新的可用先前状态；更早回滚的信息可能仍然存在。",
+  "STMemoryBooks_AutoRollback_Complete": "已完成 {{count}} 个记忆条目的回滚。",
+  "STMemoryBooks_AutoRollback_Failed": "记忆回滚失败",
+  "STMemoryBooks_Toast_SceneMarkerCleared": "场景标记已因消息删除而清除。",
+  "STMemoryBooks_GroupChatSettings": "群组聊天",
+  "STMemoryBooks_CharacterAwareMemories": "按角色区分记忆",
+  "STMemoryBooks_CharacterAwareMemoriesTooltip": "按参与角色筛选群聊记忆。取消勾选后，使用普通的单记忆书处理方式，不使用角色筛选、参与者选择、角色副本或单独的群组/角色提示词。现有条目在重写前保留原有筛选。",
+  "STMemoryBooks_SeparateGroupSidePrompts": "使用单独的群组侧边提示",
+  "STMemoryBooks_SeparateGroupSidePromptsTooltip": "自动运行时使用群组侧边提示默认值。取消勾选后，继承单人聊天默认值。每个聊天的明确选择仍然有效。此设置独立于按角色区分记忆。",
+  "STMemoryBooks_CharacterAwareDisabled": "已禁用且不生效，因为通用设置中的“按角色区分记忆”未勾选。",
+  "STMemoryBooks_SeparateGroupSidePromptsDisabled": "已禁用且不生效，因为通用设置中的“使用单独的群组侧边提示”未勾选。",
+  "STMemoryBooks_EnableSidePromptVersioning": "启用侧提示词版本控制",
+  "STMemoryBooks_SaveAllSidePromptVersions": "保存所有版本",
+  "STMemoryBooks_SidePromptVersioningHelp": "勾选此框可启用各侧提示词的版本设置。未勾选时不会创建新版本；现有历史会保留，并更新最新输出。",
+  "STMemoryBooks_SidePromptVersioningTemplateHelp": "需要在侧提示词管理器中启用版本控制。旧版本将保持禁用。",
+  "STMemoryBooks_Extract_Search": "搜索聊天消息",
+  "STMemoryBooks_Extract_CurrentChat": "搜索当前打开的聊天。选择消息作为主题剪辑的来源。",
+  "STMemoryBooks_Extract_UseSelected": "使用所选消息",
+  "STMemoryBooks_Extract_NoMatches": "没有匹配的消息。",
+  "STMemoryBooks_Extract_Changed": "聊天或所选消息已更改。请重新选择。",
+  "STMemoryBooks_Extract_Action": "提取",
+  "STMemoryBooks_Extract_Open": "提取…",
+  "STMemoryBooks_Extract_Selected": "所选消息",
+  "STMemoryBooks_Extract_Edit": "编辑选择",
+  "STMemoryBooks_Extract_SelectedCount": "所选消息：{{count}}",
+  "STMemoryBooks_TopicalClip_MessageRange": "消息范围",
+  "STMemoryBooks_Consolidation_NoPending": "没有待处理的整合保存。",
+  "STMemoryBooks_Consolidation_RecoveryHint": "继续前请检查已保存的摘要。",
+  "STMemoryBooks_Consolidation_Resume": "继续",
+  "STMemoryBooks_Consolidation_RecoveryTitle": "整合恢复",
+  "STMemoryBooks_Consolidation_Confirmed": "整合保存已确认。",
+  "STMemoryBooks_Consolidation_Pending": "待处理",
+  "STMemoryBooks_Consolidation_ReviewRequired": "无法确认已保存整合的状态。重新开始前请检查记忆书。",
+  "STMemoryBooks_Consolidation_ReviewAction": "查看详情",
+  "STMemoryBooks_Consolidation_DismissAction": "检查后关闭",
+  "STMemoryBooks_Consolidation_RecoveryPartial": "已恢复保存的摘要。请为剩余来源开始新的整合。",
+  "STMemoryBooks_Reminder_AutomaticEnabled": "开启自动记忆提醒",
+  "STMemoryBooks_Reminder_AutomaticInterval": "自动记忆提醒间隔（消息数）",
+  "STMemoryBooks_Reminder_AutomaticHelp": "开启自动创建时，首次提醒会在消息间隔加缓冲区再加上此消息数后出现，此后每增加相同数量的消息就再次提醒。即使使用词元阈值触发生成，也始终按聊天消息数计数。",
+  "STMemoryBooks_Reminder_ManualEnabled": "开启手动创建记忆提醒",
+  "STMemoryBooks_Reminder_ManualInterval": "手动记忆提醒间隔（消息数）",
+  "STMemoryBooks_Reminder_ManualHelp": "关闭自动创建时，未处理的聊天消息达到此数量后提醒，此后每增加相同数量的消息就再次提醒。",
+  "STMemoryBooks_Reminder_CommonHelp": "提醒会一直显示，直到手动关闭，且不受“显示通知”设置影响。",
+  "STMemoryBooks_Reminder_AutomaticToast": "自动记忆摘要已逾期：有 {{count}} 条未处理的消息。请检查自动记忆设置或创建记忆。",
+  "STMemoryBooks_Reminder_ManualToast": "自上次记忆摘要以来已有 {{count}} 条消息。请考虑创建记忆。"
 }

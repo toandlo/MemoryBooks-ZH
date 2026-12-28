@@ -1,5 +1,5 @@
 {
-    "display_name": "Memory Books",
+    "display_name": "章节记忆 · Memory Books",
     "loading_order": 101,
     "requires": [],
     "optional": [],
@@ -8,7 +8,7 @@
     "author": "aikohanasaki",
     "version": "9.3.4",
     "license": "AGPL-3.0",
-    "homePage": "https://github.com/aikohanasaki/SillyTavern-MemoryBooks",
-    "auto_update": true,
-    "description": "Creates and saves chat memories and trackers to SillyTavern lorebooks with keywords and numbered titles. Localized in multiple languages."
+    "homePage": "https://github.com/toandlo/MemoryBooks-ZH",
+    "auto_update": false,
+    "description": "在扩展设置里绑定世界书，选择内置 summary（章节归档）预设，圈选已定稿的正文，生成后先核对再保存"
 }

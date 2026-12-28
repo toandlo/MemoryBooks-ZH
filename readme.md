@@ -1,3 +1,17 @@
+# 章节记忆 · Memory Books
+
+在扩展设置里绑定世界书，选择内置 summary（章节归档）预设，圈选已定稿的正文，生成后先核对再保存。旧的自定义预设不会被覆盖，已有英文模板可切换或恢复内置预设。开发构建用 bun install 和 bun run build。
+
+## 安装中文版
+
+登录有权限的 GitHub 账号下载 ZIP，解压到 SillyTavern/data/用户目录/extensions/MemoryBooks-ZH/，确保 manifest.json 直接位于该目录。备份设置并停用同名原版，刷新酒馆。此版关闭自动更新。部分高级选项与原始素材仍为英文。
+
+中文版修改了界面、提示词与配置。上游项目及许可见下方。
+
+Aiko Hanasaki · AGPL-3.0-only · https://github.com/0cyris/sillytavern-memorybooks
+
+---
+
 <!--
 Copyright (C) 2024–2026 Aiko Hanasaki
 SPDX-License-Identifier: AGPL-3.0-only
